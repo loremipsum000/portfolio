@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Artwork adapted from coolicons v4.1 by Kryston Schwarze under CC BY 4.0.
+       See credits.txt and https://creativecommons.org/licenses/by/4.0/. -->
+  <symbol id="layers" viewBox="0 0 24 24" fill="none">
+    <path d="M12 2L21 8L12 14L3 8L12 2Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M21 12L12 18L3 12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M21 16L12 22L3 16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="arrow-up-right-md" viewBox="0 0 24 24" fill="none">
+    <path d="M7 17L17 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M9 7H17V15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="bell" viewBox="0 0 24 24" fill="none">
+    <path d="M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="map-pin" viewBox="0 0 24 24" fill="none">
+    <path d="M14 9C14 10.1046 13.1046 11 12 11C10.8954 11 10 10.1046 10 9C10 7.89543 10.8954 7 12 7C13.1046 7 14 7.89543 14 9Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M19 9.92308C19 16.1538 12 21 12 21C12 21 5 16.1538 5 9.92308C5 8.08696 5.7375 6.32605 7.05025 5.02772C8.36301 3.72939 10.1435 3 12 3C13.8565 3 15.637 3.72939 16.9497 5.02772C18.2625 6.32605 19 8.08696 19 9.92308Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="play-circle" viewBox="0 0 24 24" fill="none">
+    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M15 12L10 9V15L15 12Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="chat-conversation" viewBox="0 0 24 24" fill="none">
+    <path d="M16 8H20C20.5523 8 21 8.44772 21 9V20L17.6667 17.2308C17.4872 17.0817 17.2611 17 17.0277 17H9C8.44771 17 8 16.5523 8 16V13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M4 4H15C15.5523 4 16 4.44772 16 5V12C16 12.5523 15.5523 13 15 13H6.97231C6.73889 13 6.51283 13.0817 6.33329 13.2308L3 16V5C3 4.44772 3.44772 4 4 4Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="clock" viewBox="0 0 24 24" fill="none">
+    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M12 7V12H17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 24 24" fill="none">
+    <path d="M12.4538 2.98442L14.986 8.47434C15.0589 8.63224 15.2085 8.74096 15.3812 8.76144L21.3849 9.47327C21.8086 9.52351 21.9788 10.0472 21.6655 10.3369L17.2268 14.4417C17.0991 14.5597 17.042 14.7357 17.0759 14.9062L18.2541 20.8361C18.3373 21.2545 17.8918 21.5782 17.5195 21.3698L12.244 18.4168C12.0922 18.3319 11.9073 18.3319 11.7555 18.4168L6.48001 21.3698C6.1077 21.5782 5.66222 21.2545 5.74537 20.8361L6.92363 14.9062C6.95752 14.7357 6.90036 14.5597 6.77269 14.4417L2.33398 10.3369C2.02073 10.0472 2.19089 9.52351 2.61459 9.47327L8.61831 8.76144C8.791 8.74096 8.94064 8.63224 9.01347 8.47434L11.5457 2.98442C11.7244 2.59699 12.2751 2.59699 12.4538 2.98442Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+  <symbol id="search-magnifying-glass" viewBox="0 0 24 24" fill="none">
+    <path d="M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+    <path d="M15 15L21 21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+  </symbol>
+</svg>

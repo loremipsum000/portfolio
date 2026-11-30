@@ -23,15 +23,22 @@ import FavoriteMemes from '@/components/FavoriteMemes';
 import CopyEmailButton from '@/components/CopyEmailButton';
 import { EXPERIENCE, SKILLS, TOOLS, LANGUAGES, THEME_RGB_VALUES } from '@/lib/constants';
 import Link from 'next/link';
+import previewStyles from '@/components/IconographyPreview.module.css';
+
+const iconographyPreview = [
+    'layers', 'arrow-up-right-md', 'bell',
+    'map-pin', 'play-circle', 'chat-conversation',
+    'clock', 'star', 'search-magnifying-glass',
+];
 
 export default function Home() {
     const [activeTheme, setActiveTheme] = useState(0);
     const [isDark, setIsDark] = useState(true);
 
-    useEffect(() => {
-        // Save theme preference
-        localStorage.setItem('activeTheme', activeTheme.toString());
-    }, [activeTheme]);
+    function changeTheme(themeIndex: number) {
+        setActiveTheme(themeIndex);
+        localStorage.setItem('activeTheme', String(themeIndex));
+    }
 
     useEffect(() => {
         // Save dark mode preference
@@ -139,7 +146,7 @@ export default function Home() {
                     >
                         {/* 3. THEME */}
                         <div className="flex-1 min-h-[150px] sm:min-h-[180px]">
-                            <ThemeSelector currentTheme={activeTheme} setTheme={setActiveTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
+                            <ThemeSelector currentTheme={activeTheme} setTheme={changeTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
                         </div>
                         {/* 4. BEHANCE */}
                         <a 
@@ -167,7 +174,7 @@ export default function Home() {
                         transition={{ duration: 0.5, delay: 0.2 }}
                         className="col-span-1 sm:hidden md:col-span-1 md:flex lg:hidden min-h-[150px] sm:min-h-[180px]"
                     >
-                        <ThemeSelector currentTheme={activeTheme} setTheme={setActiveTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
+                        <ThemeSelector currentTheme={activeTheme} setTheme={changeTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
                     </motion.div>
 
                     {/* 4. BEHANCE - Separate on md only, hidden on sm and lg (shown in wrapper above) */}
@@ -196,7 +203,7 @@ export default function Home() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.4 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-2 lg:col-span-2 xl:col-span-4 lg:row-span-2 rounded-2xl sm:rounded-3xl p-6 sm:p-8 bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 flex flex-col h-[400px] sm:h-[450px] lg:h-auto"
+                        className="col-span-full lg:col-span-2 xl:col-span-4 rounded-2xl sm:rounded-3xl p-6 sm:p-8 bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 flex flex-col h-[400px] sm:h-[450px] lg:h-[400px]"
                     >
                         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6 flex-shrink-0">
                             <h2 className="text-lg sm:text-xl font-medium text-[var(--text-main)] flex items-center gap-2">
@@ -234,6 +241,33 @@ export default function Home() {
                             ))}
                         </div>
                     </motion.div>
+
+                    <Link
+                        href="/iconography"
+                        prefetch={false}
+                        className="col-span-full md:col-span-1 lg:col-span-2 xl:col-span-4 min-h-[248px] rounded-2xl sm:rounded-3xl group flex flex-col gap-4 p-5 sm:p-6 bg-[var(--panel-bg)] border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[rgb(var(--theme-rgb))]"
+                    >
+                        <div
+                            aria-hidden="true"
+                            className={`${previewStyles.preview} grid flex-1 min-h-[144px] grid-cols-3 grid-rows-3 gap-px overflow-hidden rounded-xl border border-[var(--border-color)] bg-[var(--border-color)]`}
+                        >
+                            {iconographyPreview.map(glyph => (
+                                <span
+                                    key={glyph}
+                                    data-featured={glyph === 'play-circle'}
+                                    className={`${previewStyles.tile} grid place-items-center`}
+                                >
+                                    <svg className="size-6 lg:size-7" viewBox="0 0 24 24">
+                                        <use href={`/iconography-assets/home-preview.svg#${glyph}`} />
+                                    </svg>
+                                </span>
+                            ))}
+                        </div>
+                        <div>
+                            <h3 className="text-lg sm:text-xl lg:text-2xl font-semibold text-[var(--text-main)] group-hover:text-[rgb(var(--theme-rgb))] transition-colors">Iconography</h3>
+                            <p className="mt-1 text-sm text-[var(--text-muted)]">Open-source icons for Figma and React.</p>
+                        </div>
+                    </Link>
 
                     {/* 5.5. LATEST SIDE PROJECTS (1/2 width on sm, 1 column on md) */}
                     <motion.div
@@ -387,12 +421,12 @@ export default function Home() {
                         <PersonalInterests />
                     </motion.div>
 
-                    {/* 9. BOOK FAVORITES (Full width on sm, 2 columns on md) */}
+                    {/* 9. BOOK FAVORITES (Full width through md) */}
                     <motion.div 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.7 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-2 lg:col-span-3 xl:col-span-6 lg:row-span-1 min-h-[250px] sm:min-h-[220px] md:min-h-[220px]"
+                        className="col-span-full lg:col-span-3 xl:col-span-6 min-h-[250px] sm:min-h-[220px]"
                     >
                         <BookFavorites />
                     </motion.div>
@@ -402,7 +436,7 @@ export default function Home() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.75 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-4 lg:col-span-4 xl:col-span-8 lg:row-span-1 min-h-[250px] sm:min-h-[220px] md:min-h-[220px]"
+                        className="col-span-full min-h-[250px] sm:min-h-[220px]"
                     >
                         <FavoriteMemes />
                     </motion.div>

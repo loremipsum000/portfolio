@@ -1,0 +1,2110 @@
+[
+  {
+    "id": "ui/arrow/outline/arrow-circle-down",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-down",
+    "component": "ArrowCircleDownIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 13L12 16L9 13M12 16L12 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-down-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-down-left",
+    "component": "ArrowCircleDownLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 11V15L13 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 9L9 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-down-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-down-right",
+    "component": "ArrowCircleDownRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 15L15 15L15 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 9L15 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-left",
+    "component": "ArrowCircleLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 15L8 12L11 9M8 12L16 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-right",
+    "component": "ArrowCircleRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 9L16 12L13 15M16 12L8 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-up",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-up",
+    "component": "ArrowCircleUpIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 11L12 8L15 11M12 8L12 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-up-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-up-left",
+    "component": "ArrowCircleUpLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 9H9V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 15L9 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-circle-up-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-circle-up-right",
+    "component": "ArrowCircleUpRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 13L15 9H11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 15L15 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-left-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-left-md",
+    "component": "ArrowDownLeftMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 7L7 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 17H7V9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-left-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-left-sm",
+    "component": "ArrowDownLeftSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 8L8 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 16H8V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-lg",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-lg",
+    "component": "ArrowDownLgIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3V21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 16L12 21L7 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-md",
+    "component": "ArrowDownMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 13L12 19L6 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-right-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-right-md",
+    "component": "ArrowDownRightMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 7L17 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 9L17 17L9 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-right-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-right-sm",
+    "component": "ArrowDownRightSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 8L16 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 10L16 16L10 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-sm",
+    "component": "ArrowDownSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 7V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 13L12 17L8 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-down-up",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-down-up",
+    "component": "ArrowDownUpIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 16L8 19L5 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8L16 5L19 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 19L16 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 5V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-left-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-left-right",
+    "component": "ArrowLeftRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 13L19 16L16 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 16H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 11L5 8L8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 8L5 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-reload-02",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-reload-02",
+    "component": "ArrowReload02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 16H19V21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4.58252 14.9969C5.1432 16.3846 6.08195 17.5872 7.29206 18.468C8.50217 19.3488 9.93511 19.8725 11.428 19.9795C12.9209 20.0865 14.4139 19.7726 15.7373 19.0734C17.0606 18.3742 18.1613 17.3177 18.9142 16.0242\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 8H5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19.4176 9.00315C18.8569 7.61541 17.9182 6.41278 16.7081 5.53197C15.498 4.65116 14.065 4.12749 12.5721 4.02048C11.0792 3.91346 9.58624 4.2274 8.26287 4.92661C6.9395 5.62582 5.83882 6.68226 5.08594 7.97584\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-undo-down-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-undo-down-left",
+    "component": "ArrowUndoDownLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 11L3 15L7 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 5H16C18.7614 5 21 7.23858 21 10C21 12.7614 18.7614 15 16 15H3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-undo-down-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-undo-down-right",
+    "component": "ArrowUndoDownRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 11L21 15L17 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 5H8C5.23858 5 3 7.23858 3 10C3 12.7614 5.23858 15 8 15H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-undo-up-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-undo-up-left",
+    "component": "ArrowUndoUpLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 13L3 9L7 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 19H16C18.7614 19 21 16.7614 21 14C21 11.2386 18.7614 9 16 9H3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-undo-up-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-undo-up-right",
+    "component": "ArrowUndoUpRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 13L21 9L17 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 19H8C5.23858 19 3 16.7614 3 14C3 11.2386 5.23858 9 8 9H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-left-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-left-md",
+    "component": "ArrowUpLeftMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 17L7 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7 15V7H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-left-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-left-sm",
+    "component": "ArrowUpLeftSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 16L8 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 14V8H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-lg",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-lg",
+    "component": "ArrowUpLgIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21L12 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7 8L12 3L17 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-md",
+    "component": "ArrowUpMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 19L12 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 11L12 5L18 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-right-md",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-right-md",
+    "component": "ArrowUpRightMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 17L17 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 7H17V15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-right-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-right-sm",
+    "component": "ArrowUpRightSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 16L16 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 8H16V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrow-up-sm",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrow-up-sm",
+    "component": "ArrowUpSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 17L12 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 11L12 7L16 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/arrows-reload-01",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "arrows-reload-01",
+    "component": "ArrowsReload01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 16H5V21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19.4176 14.9968C18.8569 16.3846 17.9182 17.5872 16.7081 18.468C15.498 19.3488 14.065 19.8725 12.5721 19.9795C11.0792 20.0865 9.58624 19.7726 8.26287 19.0734C6.9395 18.3742 5.83882 17.3177 5.08594 16.0241\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 8H19V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4.58252 9.00315C5.1432 7.61541 6.08195 6.41278 7.29206 5.53197C8.50217 4.65116 9.93511 4.12749 11.428 4.02048C12.9209 3.91346 14.4139 4.2274 15.7373 4.92661C17.0606 5.62582 18.1613 6.68226 18.9142 7.97584\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-circle-down",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-circle-down",
+    "component": "CaretCircleDownIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 11L12 14L9 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-circle-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-circle-left",
+    "component": "CaretCircleLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 15L10 12L13 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-circle-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-circle-right",
+    "component": "CaretCircleRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 9L14 12L11 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-circle-up",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-circle-up",
+    "component": "CaretCircleUpIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 13L12 10L15 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-down",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-down",
+    "component": "CaretDownIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 11L12 14L9 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-left",
+    "component": "CaretLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 15L10 12L13 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-right",
+    "component": "CaretRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 9L14 12L11 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/caret-up",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "caret-up",
+    "component": "CaretUpIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 13L12 10L15 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-down",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-down",
+    "component": "ChevronDownIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 10L12 14L8 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-down-duo",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-down-duo",
+    "component": "ChevronDownDuoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 13L12 17L8 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 7L12 11L8 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-down-xl",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-down-xl",
+    "component": "ChevronDownXlIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 9L12 16L5 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-left",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-left",
+    "component": "ChevronLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 16L10 12L14 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-left-duo",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-left-duo",
+    "component": "ChevronLeftDuoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 16L13 12L17 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 16L7 12L11 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-left-xl",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-left-xl",
+    "component": "ChevronLeftXlIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 19L8 12L15 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-right",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-right",
+    "component": "ChevronRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 8L14 12L10 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-right-duo",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-right-duo",
+    "component": "ChevronRightDuoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 8L17 12L13 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7 8L11 12L7 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-right-xl",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-right-xl",
+    "component": "ChevronRightXlIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 5L16 12L9 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-up",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-up",
+    "component": "ChevronUpIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 14L12 10L16 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-up-duo",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-up-duo",
+    "component": "ChevronUpDuoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 17L12 13L16 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 11L12 7L16 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/chevron-up-xl",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "chevron-up-xl",
+    "component": "ChevronUpXlIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 16L12 9L19 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/expand",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "expand",
+    "component": "ExpandIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 19L5 19V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 5H19V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/shrink",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "shrink",
+    "component": "ShrinkIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 14H10V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 10L14 10V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/unfold-less",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "unfold-less",
+    "component": "UnfoldLessIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 19L12 15L16 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 5L12 9L8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/arrow/outline/unfold-more",
+    "section": "ui",
+    "category": "arrow",
+    "type": "outline",
+    "name": "unfold-more",
+    "component": "UnfoldMoreIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 15L12 19L8 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 9L12 5L16 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/calendar/outline/alarm",
+    "section": "ui",
+    "category": "calendar",
+    "type": "outline",
+    "name": "alarm",
+    "component": "AlarmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 7V12H17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6.06418 2.00024L3 4.57139\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21.0041 4.57115L17.9399 2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/calendar/outline/clock",
+    "section": "ui",
+    "category": "calendar",
+    "type": "outline",
+    "name": "clock",
+    "component": "ClockIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 7V12H17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/calendar/outline/timer",
+    "section": "ui",
+    "category": "calendar",
+    "type": "outline",
+    "name": "timer",
+    "component": "TimerIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 13C20 17.4183 16.4183 21 12 21C7.58172 21 4 17.4183 4 13C4 8.58172 7.58172 5 12 5C16.4183 5 20 8.58172 20 13Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 13V9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6L19 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 2L14 2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/calendar/outline/timer-add",
+    "section": "ui",
+    "category": "calendar",
+    "type": "outline",
+    "name": "timer-add",
+    "component": "TimerAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 13C20 17.4183 16.4183 21 12 21C7.58172 21 4 17.4183 4 13C4 8.58172 7.58172 5 12 5C16.4183 5 20 8.58172 20 13Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 16V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 13L15 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6L19 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 2L14 2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/calendar/outline/timer-remove",
+    "section": "ui",
+    "category": "calendar",
+    "type": "outline",
+    "name": "timer-remove",
+    "component": "TimerRemoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 13C20 17.4183 16.4183 21 12 21C7.58172 21 4 17.4183 4 13C4 8.58172 7.58172 5 12 5C16.4183 5 20 8.58172 20 13Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 13H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6L19 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 2L14 2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell",
+    "component": "BellIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-add",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-add",
+    "component": "BellAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 13V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 10L15 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-close",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-close",
+    "component": "BellCloseIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 12L14 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 8.00006L14 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-notification",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-notification",
+    "component": "BellNotificationIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6C21 8.20914 19.2091 10 17 10C14.7909 10 13 8.20914 13 6C13 3.79086 14.7909 2 17 2C19.2091 2 21 3.79086 21 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14.0468 3.304C13.3994 3.10634 12.7121 3 12 3C8.134 3 5 6.13401 5 9.99998V13.7224C5 13.9002 4.9294 14.0706 4.80372 14.1963L4.29289 14.7071C4.10536 14.8947 4 15.149 4 15.4142V16C4 16.5523 4.44772 17 5 17H19C19.5523 17 20 16.5523 20 16V15.4142C20 15.149 19.8946 14.8947 19.7071 14.7071L19.1963 14.1963C19.0706 14.0706 19 13.9002 19 13.7224V9.99998C19 9.82354 18.9935 9.64862 18.9803 9.47617\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-off",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-off",
+    "component": "BellOffIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 17H9V18C9 19.6569 10.3431 21 12 21C13.6569 21 15 19.6569 15 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 16.9999H5C4.48717 16.9999 4.06449 16.6138 4.00673 16.1165L4 15.9999V15.4141C4 15.1489 4.10536 14.8946 4.29289 14.707L4.80372 14.1962C4.9294 14.0705 5 13.9001 5 13.7223V9.99986C5 8.15821 5.7112 6.48267 6.87393 5.23291\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 3L21 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18.9992 12.999L19.0001 9.99998C19.0001 6.134 15.8661 3 12.0001 3L11.7594 3.00406C10.9545 3.03125 10.184 3.19435 9.47021 3.47112\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-remove",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-remove",
+    "component": "BellRemoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 10H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/bell-ring",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "bell-ring",
+    "component": "BellRingIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H15V18C15 19.6569 13.6569 21 12 21C10.3431 21 9 19.6569 9 18V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 17H5C4.44772 17 4 16.5522 4 16V15.4142C4 15.149 4.10536 14.8946 4.29289 14.7071L4.80372 14.1962C4.9294 14.0706 5 13.9001 5 13.7224V9.99994C5 6.13395 8.134 2.99995 12 2.99994C15.866 2.99993 19 6.13394 19 9.99994V13.7223C19 13.9001 19.0706 14.0705 19.1963 14.1962L19.7071 14.7071C19.8946 14.8946 20 15.1489 20 15.4142V16C20 16.5522 19.5523 17 19 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18.0182 2.01367C19.3974 3.05299 20.484 4.43177 21.172 6.01574\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5.98197 2.01367C4.60275 3.05299 3.5162 4.43177 2.82812 6.01574\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/chat-circle-add",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "chat-circle-add",
+    "component": "ChatCircleAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 13.7711 3.51156 15.4226 4.39499 16.815L3 21L7.18497 19.605C8.57736 20.4884 10.2289 21 12 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 15V9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 12L15 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/chat-circle-close",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "chat-circle-close",
+    "component": "ChatCircleCloseIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 13.7711 3.51156 15.4226 4.39499 16.815L3 21L7.18497 19.605C8.57736 20.4884 10.2289 21 12 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 14L14 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 10L14 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/chat-conversation",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "chat-conversation",
+    "component": "ChatConversationIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 8H20C20.5523 8 21 8.44772 21 9V20L17.6667 17.2308C17.4872 17.0817 17.2611 17 17.0277 17H9C8.44771 17 8 16.5523 8 16V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 4H15C15.5523 4 16 4.44772 16 5V12C16 12.5523 15.5523 13 15 13H6.97231C6.73889 13 6.51283 13.0817 6.33329 13.2308L3 16V5C3 4.44772 3.44772 4 4 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/paper-plane",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "paper-plane",
+    "component": "PaperPlaneIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.3076 13.6923L15.1538 8.84619\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13.7302 20.7675L10.38 14.0673C10.2833 13.8738 10.1264 13.7169 9.93283 13.6201L3.2326 10.27C2.42568 9.86652 2.52346 8.68509 3.38572 8.41978L19.1948 3.55543C19.9621 3.31935 20.6808 4.03802 20.4447 4.8053L15.5804 20.6144C15.315 21.4767 14.1336 21.5745 13.7302 20.7675Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/phone",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "phone",
+    "component": "PhoneIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.89474 3H7.64593C8.46374 3 9.19916 3.4979 9.50289 4.25722L10.5572 6.89288C10.83 7.57495 10.7069 8.35169 10.2366 8.91603L9.66925 9.5969C9.00704 10.3916 9.06004 11.56 9.79148 12.2915L11.7085 14.2085C12.44 14.94 13.6084 14.993 14.4031 14.3307L15.084 13.7634C15.6483 13.2931 16.4251 13.17 17.1071 13.4428L19.7428 14.4971C20.5021 14.8008 21 15.5363 21 16.3541V19.1053C21 20.1517 20.1517 21 19.1053 21C10.2106 21 3 13.7894 3 4.89474C3 3.8483 3.8483 3 4.89474 3Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/communication/outline/share-android",
+    "section": "ui",
+    "category": "communication",
+    "type": "outline",
+    "name": "share-android",
+    "component": "ShareAndroidIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 18C21 19.6569 19.6569 21 18 21C16.3431 21 15 19.6569 15 18C15 16.3431 16.3431 15 18 15C19.6569 15 21 16.3431 21 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 13.5L15 16.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 12C9 13.6569 7.65685 15 6 15C4.34315 15 3 13.6569 3 12C3 10.3431 4.34315 9 6 9C7.65685 9 9 10.3431 9 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 7.5L9 10.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6C21 7.65685 19.6569 9 18 9C16.3431 9 15 7.65685 15 6C15 4.34315 16.3431 3 18 3C19.6569 3 21 4.34315 21 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/add-plus",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "add-plus",
+    "component": "AddPlusIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 12H18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 18L12 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/add-plus-circle",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "add-plus-circle",
+    "component": "AddPlusCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 16L12 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/bold",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "bold",
+    "component": "BoldIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 12H13.5C15.433 12 17 13.567 17 15.5C17 17.433 15.433 19 13.5 19H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 5V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 5H12.5C14.433 5 16 6.567 16 8.5C16 10.433 14.433 12 12.5 12H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/close-circle",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "close-circle",
+    "component": "CloseCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 9L14.9999 14.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 15L14.9999 9.00012\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/double-quotes-l",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "double-quotes-l",
+    "component": "DoubleQuotesLIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 12L14 16C14 16.5523 14.4477 17 15 17L18 17C18.5523 17 19 16.5523 19 16L19 13C19 12.4477 18.5523 12 18 12L14 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12L5 16C5 16.5523 5.44772 17 6 17L9 17C9.55228 17 10 16.5523 10 16L10 13C10 12.4477 9.55229 12 9 12L5 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 7C15.3431 7 14 8.34315 14 10L14 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 7C6.34315 7 5 8.34315 5 10L5 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/double-quotes-r",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "double-quotes-r",
+    "component": "DoubleQuotesRIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 12L19 8C19 7.44772 18.5523 7 18 7L15 7C14.4477 7 14 7.44772 14 8L14 11C14 11.5523 14.4477 12 15 12L19 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 17C17.6569 17 19 15.6569 19 14L19 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 12L10 8C10 7.44772 9.55229 7 9 7L6 7C5.44772 7 5 7.44772 5 8L5 11C5 11.5523 5.44772 12 6 12L10 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7 17C8.65685 17 10 15.6569 10 14L10 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/edit-pencil-01",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "edit-pencil-01",
+    "component": "EditPencil01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 20H4V16L15.2929 4.70711C15.6834 4.31658 16.3166 4.31658 16.7071 4.70711L19.2929 7.2929C19.6834 7.68342 19.6834 8.31658 19.2929 8.70711L8 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 8L16 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/edit-pencil-02",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "edit-pencil-02",
+    "component": "EditPencil02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 20H4V16L15.2929 4.70711C15.6834 4.31658 16.3166 4.31658 16.7071 4.70711L19.2929 7.2929C19.6834 7.68342 19.6834 8.31658 19.2929 8.70711L8 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/edit-pencil-line-01",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "edit-pencil-line-01",
+    "component": "EditPencilLine01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 20H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 20H4V16L15.2929 4.70711C15.6834 4.31658 16.3166 4.31658 16.7071 4.70711L19.2929 7.2929C19.6834 7.68342 19.6834 8.31658 19.2929 8.70711L8 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 8L16 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/edit-pencil-line-02",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "edit-pencil-line-02",
+    "component": "EditPencilLine02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 20H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 20H4V16L15.2929 4.70711C15.6834 4.31658 16.3166 4.31658 16.7071 4.70711L19.2929 7.2929C19.6834 7.68342 19.6834 8.31658 19.2929 8.70711L8 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/font",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "font",
+    "component": "FontIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 18L8 6L3 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 14L5 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 18V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 15C21 16.6569 19.6569 18 18 18C16.3431 18 15 16.6569 15 15C15 13.3431 16.3431 12 18 12C19.6569 12 21 13.3431 21 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading",
+    "component": "HeadingIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 5V12M7 12V19M7 12H17M17 5V12M17 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h1",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h1",
+    "component": "HeadingH1Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 10L19 9V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h2",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h2",
+    "component": "HeadingH2Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 12.5V12C15 10.3431 16.3431 9 18 9H18.1716C19.7337 9 21 10.2663 21 11.8284C21 12.5786 20.702 13.298 20.1716 13.8284L15 19H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h3",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h3",
+    "component": "HeadingH3Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 9H21L17 13H18C19.6569 13 21 14.3431 21 16C21 17.6569 19.6569 19 18 19C17.3793 19 16.7739 18.8076 16.2673 18.4491C15.7606 18.0906 15.3776 17.5838 15.171 16.9985\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h4",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h4",
+    "component": "HeadingH4Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 9L15.5 17H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 14V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h5",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h5",
+    "component": "HeadingH5Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 9H17L15.75 14.0158C15.8285 13.9268 15.912 13.8427 16 13.764C16.3509 13.4502 16.7732 13.2211 17.2347 13.0993C17.9264 12.9168 18.6606 12.9874 19.3049 13.2986C19.9491 13.6098 20.4609 14.1409 20.748 14.7962C21.0351 15.4515 21.0785 16.1879 20.8705 16.8724C20.6624 17.5569 20.2166 18.1445 19.6134 18.5293C19.0102 18.914 18.2894 19.0705 17.581 18.9706C16.8726 18.8706 16.2232 18.5208 15.75 17.9842\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/heading-h6",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "heading-h6",
+    "component": "HeadingH6Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.4024 14.525C14.574 15.9518 15.0656 17.7761 16.5005 18.5999C17.9354 19.4236 19.7702 18.9347 20.5986 17.508C21.427 16.0813 20.9354 14.2569 19.5005 13.4332C18.0656 12.6094 16.2309 13.0983 15.4024 14.525ZM15.4024 14.525L19 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 5V12M3 12V19M3 12H11M11 5V12M11 12V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/italic",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "italic",
+    "component": "ItalicIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 19H12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 5H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 19L14 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/layer",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "layer",
+    "component": "LayerIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 4L21 10L12 16L3 10L12 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 14L12 20L3 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/layers",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "layers",
+    "component": "LayersIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2L21 8L12 14L3 8L12 2Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 12L12 18L3 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 16L12 22L3 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-add",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-add",
+    "component": "ListAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 17H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 16L21 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 19L18 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 7H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-check",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-check",
+    "component": "ListCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 17H11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 14L16 18L14 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 12H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 7H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-checklist",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-checklist",
+    "component": "ListChecklistIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 17H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 15L5.5 18L4 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 12H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 9.99994L5.5 12.9999L4 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 7H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 5L5.5 8L4 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-ordered",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-ordered",
+    "component": "ListOrderedIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 17H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 15.6853V15.5C4 14.6716 4.67157 14 5.5 14H5.54054C6.34658 14 7 14.6534 7 15.4595C7 15.8103 6.8862 16.1517 6.67568 16.4324L4 20H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 12H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 7H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 5L6 4V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-remove",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-remove",
+    "component": "ListRemoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 17H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 16L21 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 7H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/list-unordered",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "list-unordered",
+    "component": "ListUnorderedIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 17H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 17H5.002V17.002H5V17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H5.002V12.002H5V12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 7H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 7H5.002V7.002H5V7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/mention",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "mention",
+    "component": "MentionIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 12C19 10.5022 18.5195 9.04381 17.6292 7.83928C16.7389 6.63474 15.4857 5.74755 14.0538 5.30808C12.6219 4.86861 11.0868 4.90003 9.67404 5.39774C8.2613 5.89544 7.04546 6.83318 6.2052 8.07314C5.36494 9.31309 4.94457 10.7899 5.00587 12.2865C5.06716 13.7831 5.6069 15.2205 6.54575 16.3876C7.4846 17.5547 8.77305 18.3899 10.2218 18.7704C11.6705 19.1509 13.203 19.0566 14.5942 18.5015\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 12V13C19 14.1046 18.1046 15 17 15C15.8954 15 15 14.1046 15 13V9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/move",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "move",
+    "component": "MoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21L12 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 18L12 21L9 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 9L21 12L18 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 15L3 12L6 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 6L12 3L15 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/move-horizontal",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "move-horizontal",
+    "component": "MoveHorizontalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 9L21 12L18 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 15L3 12L6 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/move-vertical",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "move-vertical",
+    "component": "MoveVerticalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21L12 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 18L12 21L9 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 6L12 3L15 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/paperclip-attechment-horizontal",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "paperclip-attechment-horizontal",
+    "component": "PaperclipAttechmentHorizontalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 6H16.75C19.6495 6 22 8.35051 22 11.25C22 14.1495 19.6495 16.5 16.75 16.5H5.5C3.567 16.5 2 14.933 2 13C2 11.067 3.567 9.5 5.5 9.5H16.75C17.7165 9.5 18.5 10.2835 18.5 11.25C18.5 12.2165 17.7165 13 16.75 13H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/paperclip-attechment-tilt",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "paperclip-attechment-tilt",
+    "component": "PaperclipAttechmentTiltIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.53564 11.4645L11.4299 4.57016C13.4802 2.51991 16.8043 2.51991 18.8546 4.57016C20.9048 6.62041 20.9048 9.94453 18.8546 11.9948L10.8996 19.9497C9.53277 21.3166 7.31669 21.3166 5.94986 19.9497C4.58302 18.5829 4.58302 16.3668 5.94986 15L13.9048 7.04503C14.5882 6.36162 15.6963 6.36162 16.3797 7.04503C17.0631 7.72845 17.0631 8.83649 16.3797 9.51991L9.48539 16.4142\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/paragraph",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "paragraph",
+    "component": "ParagraphIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5V19M16 5V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 5H11C8.79086 5 7 6.79086 7 9C7 11.2091 8.79086 13 11 13H12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/path",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "path",
+    "component": "PathIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 18C9 19.6569 7.65685 21 6 21C4.34315 21 3 19.6569 3 18C3 16.3431 4.34315 15 6 15C7.65685 15 9 16.3431 9 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 6C21 7.65685 19.6569 9 18 9C16.3431 9 15 7.65685 15 6C15 4.34315 16.3431 3 18 3C19.6569 3 21 4.34315 21 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15.8828 8.11719L8.12109 15.8789\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/redo",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "redo",
+    "component": "RedoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 8H19V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18.7094 16.3571C17.7775 17.792 16.4102 18.8904 14.8082 19.4909C13.2062 20.0915 11.4538 20.1627 9.80833 19.6939C8.16287 19.2252 6.71103 18.2413 5.66595 16.8867C4.62086 15.5321 4.03759 13.8781 4.00176 12.1675C3.96593 10.457 4.47943 8.78004 5.46687 7.38284C6.45431 5.98564 7.86368 4.94181 9.48806 4.4046C11.1124 3.86738 12.8663 3.86509 14.492 4.39805C16.1178 4.93101 17.5299 5.97114 18.521 7.36575\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/remove-minus",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "remove-minus",
+    "component": "RemoveMinusIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 12H18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/remove-minus-circle",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "remove-minus-circle",
+    "component": "RemoveMinusCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/single-quotes-l",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "single-quotes-l",
+    "component": "SingleQuotesLIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 12L10 16C10 16.5523 10.4477 17 11 17L14 17C14.5523 17 15 16.5523 15 16L15 13C15 12.4477 14.5523 12 14 12L10 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 7C11.3431 7 10 8.34315 10 10L10 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/single-quotes-r",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "single-quotes-r",
+    "component": "SingleQuotesRIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 17C13.6569 17 15 15.6569 15 14V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 12V8C15 7.44772 14.5523 7 14 7H11C10.4477 7 10 7.44772 10 8V11C10 11.5523 10.4477 12 11 12H15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/sort-ascending",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "sort-ascending",
+    "component": "SortAscendingIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 17H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 12H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 11L18 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 16L18 19L15 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 7H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/sort-descending",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "sort-descending",
+    "component": "SortDescendingIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 17L16 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 12H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 7H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 13L18 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 8L18 5L15 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/strikethrough",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "strikethrough",
+    "component": "StrikethroughIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11.9997 12C12.8952 12 13.7742 12.1924 14.5449 12.557C14.8931 12.7218 15.2134 12.9189 15.4998 13.1435C15.8473 13.416 16.1447 13.7288 16.3813 14.073C16.8126 14.7007 17.0254 15.4096 16.9973 16.1256C16.9691 16.8416 16.7012 17.5385 16.2214 18.1433C15.7416 18.7481 15.0675 19.2388 14.2697 19.564C13.4718 19.8892 12.5794 20.0371 11.6858 19.9921C10.7921 19.9471 9.92991 19.711 9.1893 19.3083C8.4487 18.9057 7.85685 18.3513 7.47559 17.7031\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 12H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16.5241 6.29688C16.1429 5.64871 15.551 5.09433 14.8104 4.69168C14.0698 4.28903 13.2076 4.05287 12.314 4.00789C11.4203 3.96291 10.5279 4.11076 9.73005 4.43598C8.9322 4.76119 8.25816 5.25185 7.77836 5.85669C7.29856 6.46153 7.03059 7.15836 7.00247 7.87436C6.99423 8.08414 7.00666 8.2933 7.03921 8.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/swatches-palette",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "swatches-palette",
+    "component": "SwatchesPaletteIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13.4975 4.91031L9.88161 18.4049C9.38131 20.272 7.46213 21.38 5.595 20.8797C3.72787 20.3794 2.61983 18.4603 3.12013 16.5931L6.73598 3.09858C6.81166 2.81615 7.10195 2.64855 7.38438 2.72423L13.1231 4.26191C13.4055 4.33759 13.5731 4.62789 13.4975 4.91031Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6.5 20.9999L20.4706 20.9999C20.763 20.9999 21 20.7629 21 20.4705V14.5293\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6.5 17.6H6.502V17.602H6.5V17.6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7.97998 20.6712L20.6416 14.767C20.9066 14.6435 21.0213 14.3285 20.8977 14.0635L18.3869 8.67894C18.2633 8.41395 17.9483 8.2993 17.6833 8.42287L12.03 11.0591\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/text",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "text",
+    "component": "TextIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 19H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 5V19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 6V5H18V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/text-align-center",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "text-align-center",
+    "component": "TextAlignCenterIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 18H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 14H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 10H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 6H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/text-align-justify",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "text-align-justify",
+    "component": "TextAlignJustifyIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 18H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 14H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 10H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 6H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/text-align-left",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "text-align-left",
+    "component": "TextAlignLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 18H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 14H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 10H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 6H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/text-align-right",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "text-align-right",
+    "component": "TextAlignRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 18H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 14H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 10H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 6H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/underline",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "underline",
+    "component": "UnderlineIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 19H18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 5V11C16 13.2091 14.2091 15 12 15C9.79086 15 8 13.2091 8 11V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/edit/outline/undo",
+    "section": "ui",
+    "category": "edit",
+    "type": "outline",
+    "name": "undo",
+    "component": "UndoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 8H5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5.29053 16.3571C6.22236 17.792 7.58966 18.8904 9.19169 19.4909C10.7937 20.0915 12.5461 20.1627 14.1916 19.6939C15.837 19.2252 17.2889 18.2413 18.3339 16.8867C19.379 15.5321 19.9623 13.8781 19.9981 12.1675C20.034 10.457 19.5205 8.78004 18.533 7.38284C17.5456 5.98564 16.1362 4.94181 14.5118 4.4046C12.8874 3.86738 11.1336 3.86509 9.50784 4.39805C7.88206 4.93101 6.46997 5.97114 5.47887 7.36575\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud",
+    "component": "CloudIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2597)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2597\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-add",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-add",
+    "component": "CloudAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2590)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M12 16V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M9 13L15 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2590\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M12 16V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M9 13L15 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-check",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-check",
+    "component": "CloudCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2595)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M15 11L11 15L9 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2595\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M15 11L11 15L9 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-close",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-close",
+    "component": "CloudCloseIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2594)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M10 15L14 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M10 11.0001L14 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2594\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M10 15L14 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M10 11.0001L14 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-download",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-download",
+    "component": "CloudDownloadIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2593)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M12 9V15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M15 13L12 15L9 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2593\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M12 9V15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M15 13L12 15L9 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-off",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-off",
+    "component": "CloudOffIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2596)\"><path d=\"M19 19H6C3.23858 19 1 16.7614 1 14C1 11.35 3.06162 9.18144 5.6685 9.01082C6.00446 8.30046 6.45645 7.6557 7 7.10102M10 5.28988C10.6337 5.10128 11.305 5 12 5C15.5267 5 18.4442 7.60802 18.9292 11.0006C18.9528 11.0002 18.9764 11 19 11C21.2091 11 23 12.7909 23 15C23 15.9459 22.6716 16.8152 22.1227 17.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M5 5L21 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2596\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19H6C3.23858 19 1 16.7614 1 14C1 11.35 3.06162 9.18144 5.6685 9.01082C6.00446 8.30046 6.45645 7.6557 7 7.10102M10 5.28988C10.6337 5.10128 11.305 5 12 5C15.5267 5 18.4442 7.60802 18.9292 11.0006C18.9528 11.0002 18.9764 11 19 11C21.2091 11 23 12.7909 23 15C23 15.9459 22.6716 16.8152 22.1227 17.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M5 5L21 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-remove",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-remove",
+    "component": "CloudRemoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2591)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M9 13H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2591\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M9 13H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/cloud-upload",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "cloud-upload",
+    "component": "CloudUploadIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2592)\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M12 16L12 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M9 12L12 10L15 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></g><defs><clipPath id=\"clip0_119_2592\"><rect width=\"24\" height=\"24\" fill=\"white\"/></clipPath></defs></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C21.2091 19 23 17.2091 23 15C23 12.7909 21.2091 11 19 11C18.9764 11 18.9528 11.0002 18.9292 11.0006C18.4442 7.60802 15.5267 5 12 5C9.20335 5 6.78975 6.64004 5.6685 9.01082C3.06162 9.18144 1 11.35 1 14C1 16.7614 3.23858 19 6 19H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M12 16L12 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M9 12L12 10L15 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/files",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "files",
+    "component": "FilesIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 21L13 21C13.5523 21 14 20.5523 14 20V10.4142C14 10.149 13.8946 9.89464 13.7071 9.70711L10.2929 6.29289C10.1054 6.10536 9.851 6 9.58579 6L4 6C3.44772 6 3 6.44772 3 7L3 20C3 20.5523 3.44772 21 4 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M10 6L10 4C10 3.44771 10.4477 3 11 3L16.5858 3C16.851 3 17.1054 3.10536 17.2929 3.29289L20.7071 6.70711C20.8946 6.89464 21 7.149 21 7.41421V17C21 17.5523 20.5523 18 20 18L14 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M14 11L10 11C9.44772 11 9 10.5523 9 10L9 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M21 8L17 8C16.4477 8 16 7.55228 16 7L16 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 21L13 21C13.5523 21 14 20.5523 14 20V10.4142C14 10.149 13.8946 9.89464 13.7071 9.70711L10.2929 6.29289C10.1054 6.10536 9.851 6 9.58579 6L4 6C3.44772 6 3 6.44772 3 7L3 20C3 20.5523 3.44772 21 4 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M10 6L10 4C10 3.44771 10.4477 3 11 3L16.5858 3C16.851 3 17.1054 3.10536 17.2929 3.29289L20.7071 6.70711C20.8946 6.89464 21 7.149 21 7.41421V17C21 17.5523 20.5523 18 20 18L14 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M14 11L10 11C9.44772 11 9 10.5523 9 10L9 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M21 8L17 8C16.4477 8 16 7.55228 16 7L16 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/file/outline/folders",
+    "section": "ui",
+    "category": "file",
+    "type": "outline",
+    "name": "folders",
+    "component": "FoldersIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 21L4 21C3.44772 21 3 20.5523 3 20L3 11L16 11C16.5523 11 17 11.4477 17 12L17 20C17 20.5523 16.5523 21 16 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M17 15H20C20.5523 15 21 14.5523 21 14V6C21 5.44772 20.5523 5 20 5L7 5L7 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M10 11L8.74471 9.38606C8.55526 9.14247 8.26395 9 7.95536 9H4C3.44772 9 3 9.44772 3 10V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/><path d=\"M14 5L12.7447 3.38606C12.5553 3.14247 12.264 3 11.9554 3H8C7.44772 3 7 3.44772 7 4V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 21L4 21C3.44772 21 3 20.5523 3 20L3 11L16 11C16.5523 11 17 11.4477 17 12L17 20C17 20.5523 16.5523 21 16 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M17 15H20C20.5523 15 21 14.5523 21 14V6C21 5.44772 20.5523 5 20 5L7 5L7 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M10 11L8.74471 9.38606C8.55526 9.14247 8.26395 9 7.95536 9H4C3.44772 9 3 9.44772 3 10V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/><path d=\"M14 5L12.7447 3.38606C12.5553 3.14247 12.264 3 11.9554 3H8C7.44772 3 7 3.44772 7 4V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FAFAFA\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/book",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "book",
+    "component": "BookIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 20.25V5C5 3.89543 5.89543 3 7 3H18C18.5523 3 19 3.44772 19 4V17C19 17.5523 18.5523 18 18 18M5 20.25C5 19.0074 6.00736 18 7.25 18H18M5 20.25C5 20.6642 5.33579 21 5.75 21H17C17.5523 21 18 20.5523 18 20V18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/book-open",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "book-open",
+    "component": "BookOpenIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 5H15C13.3431 5 12 6.34315 12 8V20L13.1094 18.3359C13.6658 17.5013 14.6025 17 15.6056 17H20C20.5523 17 21 16.5523 21 16V6C21 5.44772 20.5523 5 20 5Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 5H9C10.6569 5 12 6.34315 12 8V20L10.8906 18.3359C10.3342 17.5013 9.39751 17 8.39445 17H4C3.44772 17 3 16.5523 3 16V6C3 5.44772 3.44772 5 4 5Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/chart-bar-horizontal-01",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "chart-bar-horizontal-01",
+    "component": "ChartBarHorizontal01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 4V9L4 9L4 3L12 3C12.5523 3 13 3.44772 13 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 10V14C20 14.5523 19.5523 15 19 15L4 15L4 9L19 9C19.5523 9 20 9.44772 20 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 15V20C16 20.5523 15.5523 21 15 21L4 21L4 15L16 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/chart-bar-vertical-01",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "chart-bar-vertical-01",
+    "component": "ChartBarVertical01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 11H9V20H3V12C3 11.4477 3.44772 11 4 11Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 8H20C20.5523 8 21 8.44772 21 9V20H15V8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 4H14C14.5523 4 15 4.44772 15 5V20H9V5C9 4.44772 9.44772 4 10 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/chart-pie",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "chart-pie",
+    "component": "ChartPieIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 18.5L12 12V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/check",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "check",
+    "component": "CheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 12L10.2426 16.2426L18.7279 7.75735\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3A4861\"/></svg>",
+    "darkSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 12L10.2426 16.2426L18.7279 7.75735\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#53B844\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/check-all",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "check-all",
+    "component": "CheckAllIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 12.4853L12.2426 16.728L20.7279 8.24271\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12.4853L7.24264 16.728M12.5 11.5001L15.7279 8.24271\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/check-all-big",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "check-all-big",
+    "component": "CheckAllBigIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_119_2731)\"><path d=\"M7 12.0001L11.9497 16.9499L22.5563 6.34326\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M2.05029 12.0504L7.00004 17.0002M12.3033 11.6969L17.6066 6.39355\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></g><defs><clipPath id=\"clip0_119_2731\"><rect width=\"24\" height=\"24\" fill=\"currentColor\"/></clipPath></defs></svg>"
+  },
+  {
+    "id": "ui/interface/outline/check-big",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "check-big",
+    "component": "CheckBigIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 12.0001L8.94975 16.9499L19.5563 6.34326\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/command",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "command",
+    "component": "CommandIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 18V15H18C19.6569 15 21 16.3431 21 18C21 19.6569 19.6569 21 18 21C16.3431 21 15 19.6569 15 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 18V15H6C4.34315 15 3 16.3431 3 18C3 19.6569 4.34315 21 6 21C7.65685 21 9 19.6569 9 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 9H15V15H9V9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 6V9H18C19.6569 9 21 7.65685 21 6C21 4.34315 19.6569 3 18 3C16.3431 3 15 4.34315 15 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 6V9H6C4.34315 9 3 7.65685 3 6C3 4.34315 4.34315 3 6 3C7.65685 3 9 4.34315 9 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/download",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "download",
+    "component": "DownloadIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 21H18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 3L12 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 12L12 17L7 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/drag-horizontal",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "drag-horizontal",
+    "component": "DragHorizontalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 15C17 14.4477 17.4477 14 18 14C18.5523 14 19 14.4477 19 15C19 15.5523 18.5523 16 18 16C17.4477 16 17 15.5523 17 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 15C11 14.4477 11.4477 14 12 14C12.5523 14 13 14.4477 13 15C13 15.5523 12.5523 16 12 16C11.4477 16 11 15.5523 11 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 15C5 14.4477 5.44772 14 6 14C6.55228 14 7 14.4477 7 15C7 15.5523 6.55228 16 6 16C5.44772 16 5 15.5523 5 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 9C17 8.44772 17.4477 8 18 8C18.5523 8 19 8.44772 19 9C19 9.55228 18.5523 10 18 10C17.4477 10 17 9.55228 17 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 9C11 8.44772 11.4477 8 12 8C12.5523 8 13 8.44772 13 9C13 9.55228 12.5523 10 12 10C11.4477 10 11 9.55228 11 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 9C5 8.44772 5.44772 8 6 8C6.55228 8 7 8.44772 7 9C7 9.55228 6.55228 10 6 10C5.44772 10 5 9.55228 5 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/drag-vertical",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "drag-vertical",
+    "component": "DragVerticalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 19C14.4477 19 14 18.5523 14 18C14 17.4477 14.4477 17 15 17C15.5523 17 16 17.4477 16 18C16 18.5523 15.5523 19 15 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 19C8.44772 19 8 18.5523 8 18C8 17.4477 8.44772 17 9 17C9.55228 17 10 17.4477 10 18C10 18.5523 9.55228 19 9 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 13C14.4477 13 14 12.5523 14 12C14 11.4477 14.4477 11 15 11C15.5523 11 16 11.4477 16 12C16 12.5523 15.5523 13 15 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 13C8.44772 13 8 12.5523 8 12C8 11.4477 8.44772 11 9 11C9.55228 11 10 11.4477 10 12C10 12.5523 9.55228 13 9 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 7C14.4477 7 14 6.55228 14 6C14 5.44772 14.4477 5 15 5C15.5523 5 16 5.44772 16 6C16 6.55228 15.5523 7 15 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 7C8.44772 7 8 6.55228 8 6C8 5.44772 8.44772 5 9 5C9.55228 5 10 5.44772 10 6C10 6.55228 9.55228 7 9 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/dummy-circle",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "dummy-circle",
+    "component": "DummyCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/filter",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "filter",
+    "component": "FilterIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 4H19C19.5523 4 20 4.44772 20 5V6.58579C20 6.851 19.8946 7.10536 19.7071 7.29289L14.2929 12.7071C14.1054 12.8946 14 13.149 14 13.4142V18.382C14 18.7607 13.786 19.107 13.4472 19.2764L11.4472 20.2764C10.7823 20.6088 10 20.1253 10 19.382V13.4142C10 13.149 9.89464 12.8946 9.70711 12.7071L4.29289 7.29289C4.10536 7.10536 4 6.851 4 6.58579V5C4 4.44772 4.44772 4 5 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/filter-off",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "filter-off",
+    "component": "FilterOffIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 4H19C19.5523 4 20 4.44772 20 5V6.58579C20 6.851 19.8946 7.10536 19.7071 7.29289L18 9M7.5 4H5C4.44772 4 4 4.44772 4 5V6.58579C4 6.851 4.10536 7.10536 4.29289 7.29289L9.70711 12.7071C9.89464 12.8946 10 13.149 10 13.4142V19.382C10 20.1253 10.7823 20.6088 11.4472 20.2764L13.4472 19.2764C13.786 19.107 14 18.7607 14 18.382V13.4142C14 13.149 14.1054 12.8946 14.2929 12.7071L15.5 11.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 1L19 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/heart-02",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "heart-02",
+    "component": "Heart02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11.9999 20L19.3717 11.8911C20.843 10.2726 20.7838 7.78388 19.2371 6.23724C17.5102 4.51032 14.6656 4.66787 13.14 6.57493L11.9999 8.00001L10.8598 6.57493C9.33419 4.66787 6.48959 4.51032 4.76267 6.23724C3.21603 7.78388 3.15681 10.2726 4.62813 11.8911L11.9999 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/line-l",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "line-l",
+    "component": "LineLIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 19V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/line-m",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "line-m",
+    "component": "LineMIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 17V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/line-s",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "line-s",
+    "component": "LineSIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 15V9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/line-xl",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "line-xl",
+    "component": "LineXlIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 21V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/link",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "link",
+    "component": "LinkIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9.17188 14.8287L14.8287 9.17188\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7.05014 11.293L5.63593 12.7072C4.07383 14.2693 4.07383 16.8019 5.63593 18.364C7.19803 19.9261 9.73069 19.9261 11.2928 18.364L12.707 16.9498\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.293 7.05014L12.7072 5.63593C14.2693 4.07383 16.8019 4.07383 18.364 5.63593C19.9261 7.19803 19.9261 9.73069 18.364 11.2928L16.9498 12.707\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/link-break",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "link-break",
+    "component": "LinkBreakIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 20V18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 16L20 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M7.05014 11.293L5.63593 12.7072C4.07383 14.2693 4.07383 16.8019 5.63593 18.364C7.19803 19.9261 9.73069 19.9261 11.2928 18.364L12.707 16.9498\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 8L4 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.293 7.05014L12.7072 5.63593C14.2693 4.07383 16.8019 4.07383 18.364 5.63593C19.9261 7.19803 19.9261 9.73069 18.364 11.2928L16.9498 12.707\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 4L8 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/link-horizontal",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "link-horizontal",
+    "component": "LinkHorizontalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 8H17C19.2091 8 21 9.79086 21 12C21 14.2091 19.2091 16 17 16H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 8H7C4.79086 8 3 9.79086 3 12C3 14.2091 4.79086 16 7 16H9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/link-horizontal-off",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "link-horizontal-off",
+    "component": "LinkHorizontalOffIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 12H12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 8H17C19.2091 8 21 9.79086 21 12C21 13.1947 20.4762 14.2671 19.6458 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 16H7C4.79086 16 3 14.2091 3 12C3 9.79086 4.79086 8 7 8H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 4L20 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/link-vertical",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "link-vertical",
+    "component": "LinkVerticalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 8L12 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 15V17C16 19.2091 14.2091 21 12 21C9.79086 21 8 19.2091 8 17L8 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 9V7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7L8 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/magnifying-glass-minus",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "magnifying-glass-minus",
+    "component": "MagnifyingGlassMinusIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 10H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 15L21 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/magnifying-glass-plus",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "magnifying-glass-plus",
+    "component": "MagnifyingGlassPlusIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 10H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 7V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 15L21 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/option",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "option",
+    "component": "OptionIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 7H8.43381C8.78507 7 9.11058 7.1843 9.2913 7.4855L14.7087 16.5145C14.8894 16.8157 15.2149 17 15.5662 17H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 7L21 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/radio-fill",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "radio-fill",
+    "component": "RadioFillIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/radio-unchecked",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "radio-unchecked",
+    "component": "RadioUncheckedIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/search-magnifying-glass",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "search-magnifying-glass",
+    "component": "SearchMagnifyingGlassIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 15L21 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/shopping-cart-01",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "shopping-cart-01",
+    "component": "ShoppingCart01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 19C19 20.1046 18.1046 21 17 21C15.8954 21 15 20.1046 15 19C15 17.8954 15.8954 17 17 17C18.1046 17 19 17.8954 19 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 19C10 20.1046 9.10457 21 8 21C6.89543 21 6 20.1046 6 19C6 17.8954 6.89543 17 8 17C9.10457 17 10 17.8954 10 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 3H4.19158C4.66312 3 5.07059 3.3294 5.16939 3.79047L7.83061 16.2095C7.92941 16.6706 8.33688 17 8.80842 17H17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 6H19.6708C20.3362 6 20.816 6.63779 20.6316 7.27716L18.9008 13.2772C18.7773 13.7052 18.3855 14 17.94 14H7.73077\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/shopping-cart-02",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "shopping-cart-02",
+    "component": "ShoppingCart02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 21C17.4477 21 17 20.5523 17 20C17 19.4477 17.4477 19 18 19C18.5523 19 19 19.4477 19 20C19 20.5523 18.5523 21 18 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 21C7.44772 21 7 20.5523 7 20C7 19.4477 7.44772 19 8 19C8.55228 19 9 19.4477 9 20C9 20.5523 8.55228 21 8 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 3H3.76772C4.24998 3 4.66354 3.3442 4.7511 3.81845L7 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5.5 6H19.7429C20.386 6 20.8619 6.59824 20.7173 7.22486L18.8712 15.2249C18.7665 15.6786 18.3625 16 17.8968 16H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/slider-01",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "slider-01",
+    "component": "Slider01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 15L21 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 15H5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 15C10 16.3807 8.88071 17.5 7.5 17.5C6.11929 17.5 5 16.3807 5 15C5 13.6193 6.11929 12.5 7.5 12.5C8.88071 12.5 10 13.6193 10 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 9H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 9H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 9C19 10.3807 17.8807 11.5 16.5 11.5C15.1193 11.5 14 10.3807 14 9C14 7.61929 15.1193 6.5 16.5 6.5C17.8807 6.5 19 7.61929 19 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/slider-02",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "slider-02",
+    "component": "Slider02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 18L21 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 18H5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 18C10 19.3807 8.88071 20.5 7.5 20.5C6.11929 20.5 5 19.3807 5 18C5 16.6193 6.11929 15.5 7.5 15.5C8.88071 15.5 10 16.6193 10 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 12C19 13.3807 17.8807 14.5 16.5 14.5C15.1193 14.5 14 13.3807 14 12C14 10.6193 15.1193 9.5 16.5 9.5C17.8807 9.5 19 10.6193 19 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 6H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 6H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 6C13 7.38071 11.8807 8.5 10.5 8.5C9.11929 8.5 8 7.38071 8 6C8 4.61929 9.11929 3.5 10.5 3.5C11.8807 3.5 13 4.61929 13 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/slider-03",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "slider-03",
+    "component": "Slider03Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 18H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 18H6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 20L6 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M20 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 14L16 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 6H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 6H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 8L10 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/star",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "star",
+    "component": "StarIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12.4538 2.98442L14.986 8.47434C15.0589 8.63224 15.2085 8.74096 15.3812 8.76144L21.3849 9.47327C21.8086 9.52351 21.9788 10.0472 21.6655 10.3369L17.2268 14.4417C17.0991 14.5597 17.042 14.7357 17.0759 14.9062L18.2541 20.8361C18.3373 21.2545 17.8918 21.5782 17.5195 21.3698L12.244 18.4168C12.0922 18.3319 11.9073 18.3319 11.7555 18.4168L6.48001 21.3698C6.1077 21.5782 5.66222 21.2545 5.74537 20.8361L6.92363 14.9062C6.95752 14.7357 6.90036 14.5597 6.77269 14.4417L2.33398 10.3369C2.02073 10.0472 2.19089 9.52351 2.61459 9.47327L8.61831 8.76144C8.791 8.74096 8.94064 8.63224 9.01347 8.47434L11.5457 2.98442C11.7244 2.59699 12.2751 2.59699 12.4538 2.98442Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/swicht-left",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "swicht-left",
+    "component": "SwichtLeftIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 6H16C19.3137 6 22 8.68629 22 12C22 15.3137 19.3137 18 16 18H8C4.68629 18 2 15.3137 2 12C2 8.68629 4.68629 6 8 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M8 15C6.34315 15 5 13.6569 5 12C5 10.3431 6.34315 9 8 9C9.65685 9 11 10.3431 11 12C11 13.6569 9.65685 15 8 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/interface/outline/swicht-right",
+    "section": "ui",
+    "category": "interface",
+    "type": "outline",
+    "name": "swicht-right",
+    "component": "SwichtRightIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 6H16C19.3137 6 22 8.68629 22 12C22 15.3137 19.3137 18 16 18H8C4.68629 18 2 15.3137 2 12C2 8.68629 4.68629 6 8 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 15C14.3431 15 13 13.6569 13 12C13 10.3431 14.3431 9 16 9C17.6569 9 19 10.3431 19 12C19 13.6569 17.6569 15 16 15Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/bulb",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "bulb",
+    "component": "BulbIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 21H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 9C6 5.68629 8.68629 3 12 3C15.3137 3 18 5.68629 18 9C18 10.3923 17.5257 11.6739 16.73 12.692C15.8506 13.8169 15 15.0766 15 16.5045V17.0002C15 17.5525 14.5523 18.0002 14 18.0002H10C9.44772 18.0002 9 17.5525 9 17.0002V16.5045C9 15.0766 8.14938 13.8169 7.27004 12.692C6.47426 11.6739 6 10.3923 6 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/cupcake",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "cupcake",
+    "component": "CupcakeIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 14H19L18.1227 20.1414C18.0523 20.6341 17.6304 21 17.1327 21H6.8673C6.36965 21 5.94772 20.6341 5.87735 20.1414L5 14Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 21L14 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 21L10 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 11.25C3 12.5274 3.71228 13.6908 5 14H19C20.3031 13.3956 21 11.7636 21 10.3333C21 8.79791 19.9704 7.48291 18.5096 6.93679C18.1969 6.81987 18 6.51793 18 6.20833C18 4.94268 16.8807 3.91667 15.5 3.91667C15.2737 3.91667 15.0545 3.94422 14.846 3.99587C14.4138 4.10296 13.9304 4.07933 13.5585 3.85082C12.684 3.31345 11.6319 3 10.5 3C7.46243 3 5 5.25723 5 8.04167C5 8.39362 4.77097 8.716 4.44296 8.89893C3.57781 9.38141 3 10.2538 3 11.25Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/first-aid",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "first-aid",
+    "component": "FirstAidIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 21H10C9.44772 21 9 20.5523 9 20L9 15L4 15C3.44772 15 3 14.5523 3 14V10C3 9.44771 3.44772 9 4 9L9 9L9 4C9 3.44772 9.44772 3 10 3H14C14.5523 3 15 3.44772 15 4V9L20 9C20.5523 9 21 9.44772 21 10V14C21 14.5523 20.5523 15 20 15H15V20C15 20.5523 14.5523 21 14 21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/leaf",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "leaf",
+    "component": "LeafIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.82892 17.0806C2.58627 10.0095 8.24313 4.35268 18.8498 5.05981C19.5568 15.6663 13.9 21.3232 6.82892 17.0806Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 18.9093L10.6569 13.2524\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/moon",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "moon",
+    "component": "MoonIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20.6144 14.6145C19.787 14.8653 18.9093 15.0001 18 15.0001C13.0294 15.0001 9 10.9707 9 6.00014C9 5.09088 9.13484 4.21311 9.38561 3.38574C5.69007 4.50583 3 7.93883 3 12.0001C3 16.9707 7.02944 21.0001 12 21.0001C16.0613 21.0001 19.4943 18.3101 20.6144 14.6145Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/planet",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "planet",
+    "component": "PlanetIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17.0002 5.59977C19.0101 5.26987 20.5139 5.531 21.0527 6.46423C22.1573 8.3774 18.7877 12.3908 13.5265 15.4283C8.26524 18.4659 3.10475 19.3774 2.00018 17.4642C1.36987 16.3725 2.1965 14.5969 4.00018 12.7089\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/rainbow",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "rainbow",
+    "component": "RainbowIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 17V15C21 10.0294 16.9706 6 12 6C7.02944 6 3 10.0294 3 15V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 17V15C18 11.6863 15.3137 9 12 9C8.68629 9 6 11.6863 6 15V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 17V15C15 13.3431 13.6569 12 12 12C10.3431 12 9 13.3431 9 15V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/live/outline/sun",
+    "section": "ui",
+    "category": "live",
+    "type": "outline",
+    "name": "sun",
+    "component": "SunIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 4V2M12 20V22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6.41421 6.41421L5 5M17.7279 17.7279L19.1421 19.1421\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 12H2M20 12H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17.7279 6.41421L19.1421 5M6.41421 17.7279L5 19.1421\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/forward",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "forward",
+    "component": "ForwardIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12L12 7V17L21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 12L3 7V17L12 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/pause-circle",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "pause-circle",
+    "component": "PauseCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M14 9L14 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 9L10 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/play-circle",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "play-circle",
+    "component": "PlayCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 12L10 9V15L15 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/rewind",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "rewind",
+    "component": "RewindIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 12L21 7V17L12 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12L12 7V17L3 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/shuffle",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "shuffle",
+    "component": "ShuffleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 20L21 17L18 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 4L21 7L18 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 7H17C15.8744 7 14.8357 7.37194 14 7.99963M3 17H7C8.12561 17 9.16434 16.6281 10 16.0004\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 7H7C9.76142 7 12 9.23858 12 12C12 14.7614 14.2386 17 17 17H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/media/outline/stop-circle",
+    "section": "ui",
+    "category": "media",
+    "type": "outline",
+    "name": "stop-circle",
+    "component": "StopCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M10 9H14C14.5523 9 15 9.44772 15 10V14C15 14.5523 14.5523 15 14 15H10C9.44772 15 9 14.5523 9 14V10C9 9.44772 9.44772 9 10 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/close-lg",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "close-lg",
+    "component": "CloseLgIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 21L3 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 3L2.99994 21.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/close-md",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "close-md",
+    "component": "CloseMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 18L6 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 6L5.99997 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/close-sm",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "close-sm",
+    "component": "CloseSmIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 16L8 8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 8L7.99997 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/hamburger-lg",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "hamburger-lg",
+    "component": "HamburgerLgIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 17H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 7H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/hamburger-md",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "hamburger-md",
+    "component": "HamburgerMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 17H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 7H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-alt-01",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-alt-01",
+    "component": "MenuAlt01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 17L19 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 7H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-alt-02",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-alt-02",
+    "component": "MenuAlt02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 17L19 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 7L19 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-alt-03",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-alt-03",
+    "component": "MenuAlt03Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 17L13 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 7L13 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-alt-04",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-alt-04",
+    "component": "MenuAlt04Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 17L19 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 7L13 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-alt-05",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-alt-05",
+    "component": "MenuAlt05Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 17L13 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 12H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11 7L19 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-duo-lg",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-duo-lg",
+    "component": "MenuDuoLgIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 15H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 9H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/menu-duo-md",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "menu-duo-md",
+    "component": "MenuDuoMdIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 15H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5 9H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/more-grid-big",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "more-grid-big",
+    "component": "MoreGridBigIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 19C17.4477 19 17 18.5523 17 18C17 17.4477 17.4477 17 18 17C18.5523 17 19 17.4477 19 18C19 18.5523 18.5523 19 18 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 19C11.4477 19 11 18.5523 11 18C11 17.4477 11.4477 17 12 17C12.5523 17 13 17.4477 13 18C13 18.5523 12.5523 19 12 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 19C5.44772 19 5 18.5523 5 18C5 17.4477 5.44772 17 6 17C6.55228 17 7 17.4477 7 18C7 18.5523 6.55228 19 6 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 13C17.4477 13 17 12.5523 17 12C17 11.4477 17.4477 11 18 11C18.5523 11 19 11.4477 19 12C19 12.5523 18.5523 13 18 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 13C11.4477 13 11 12.5523 11 12C11 11.4477 11.4477 11 12 11C12.5523 11 13 11.4477 13 12C13 12.5523 12.5523 13 12 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 13C5.44772 13 5 12.5523 5 12C5 11.4477 5.44772 11 6 11C6.55228 11 7 11.4477 7 12C7 12.5523 6.55228 13 6 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 7C17.4477 7 17 6.55228 17 6C17 5.44772 17.4477 5 18 5C18.5523 5 19 5.44772 19 6C19 6.55228 18.5523 7 18 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 7C11.4477 7 11 6.55228 11 6C11 5.44772 11.4477 5 12 5C12.5523 5 13 5.44772 13 6C13 6.55228 12.5523 7 12 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 7C5.44772 7 5 6.55228 5 6C5 5.44772 5.44772 5 6 5C6.55228 5 7 5.44772 7 6C7 6.55228 6.55228 7 6 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/more-grid-small",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "more-grid-small",
+    "component": "MoreGridSmallIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 16C14.4477 16 14 15.5523 14 15C14 14.4477 14.4477 14 15 14C15.5523 14 16 14.4477 16 15C16 15.5523 15.5523 16 15 16Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 16C8.44772 16 8 15.5523 8 15C8 14.4477 8.44772 14 9 14C9.55228 14 10 14.4477 10 15C10 15.5523 9.55228 16 9 16Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 10C14.4477 10 14 9.55228 14 9C14 8.44772 14.4477 8 15 8C15.5523 8 16 8.44772 16 9C16 9.55228 15.5523 10 15 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 10C8.44772 10 8 9.55228 8 9C8 8.44772 8.44772 8 9 8C9.55228 8 10 8.44772 10 9C10 9.55228 9.55228 10 9 10Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/more-horizontal",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "more-horizontal",
+    "component": "MoreHorizontalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 13C17.4477 13 17 12.5523 17 12C17 11.4477 17.4477 11 18 11C18.5523 11 19 11.4477 19 12C19 12.5523 18.5523 13 18 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 13C11.4477 13 11 12.5523 11 12C11 11.4477 11.4477 11 12 11C12.5523 11 13 11.4477 13 12C13 12.5523 12.5523 13 12 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 13C5.44772 13 5 12.5523 5 12C5 11.4477 5.44772 11 6 11C6.55228 11 7 11.4477 7 12C7 12.5523 6.55228 13 6 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/menu/outline/more-vertical",
+    "section": "ui",
+    "category": "menu",
+    "type": "outline",
+    "name": "more-vertical",
+    "component": "MoreVerticalIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 19C11.4477 19 11 18.5523 11 18C11 17.4477 11.4477 17 12 17C12.5523 17 13 17.4477 13 18C13 18.5523 12.5523 19 12 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 13C11.4477 13 11 12.5523 11 12C11 11.4477 11.4477 11 12 11C12.5523 11 13 11.4477 13 12C13 12.5523 12.5523 13 12 13Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 7C11.4477 7 11 6.55228 11 6C11 5.44772 11.4477 5 12 5C12.5523 5 13 5.44772 13 6C13 6.55228 12.5523 7 12 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/navigation/outline/compass",
+    "section": "ui",
+    "category": "navigation",
+    "type": "outline",
+    "name": "compass",
+    "component": "CompassIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13.5 13.5L16 8L10.5 10.5L8 16L13.5 13.5Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/navigation/outline/flag",
+    "section": "ui",
+    "category": "navigation",
+    "type": "outline",
+    "name": "flag",
+    "component": "FlagIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 21V5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M4 15.6867C9.81818 11.1373 14.1818 20.2361 20 15.6867V4.31329C14.1818 8.86266 9.81818 -0.236079 4 4.31329V15.6867Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/navigation/outline/map",
+    "section": "ui",
+    "category": "navigation",
+    "type": "outline",
+    "name": "map",
+    "component": "MapIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 3L15 6V21L21 18V3Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 21L9 18V3L15 6V21Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 3L3 6V21L9 18V3Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/navigation/outline/map-pin",
+    "section": "ui",
+    "category": "navigation",
+    "type": "outline",
+    "name": "map-pin",
+    "component": "MapPinIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 9C14 10.1046 13.1046 11 12 11C10.8954 11 10 10.1046 10 9C10 7.89543 10.8954 7 12 7C13.1046 7 14 7.89543 14 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 9.92308C19 16.1538 12 21 12 21C12 21 5 16.1538 5 9.92308C5 8.08696 5.7375 6.32605 7.05025 5.02772C8.36301 3.72939 10.1435 3 12 3C13.8565 3 15.637 3.72939 16.9497 5.02772C18.2625 6.32605 19 8.08696 19 9.92308Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/navigation/outline/navigation",
+    "section": "ui",
+    "category": "navigation",
+    "type": "outline",
+    "name": "navigation",
+    "component": "NavigationIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.27 20.7676L13.6201 14.0674C13.7169 13.8738 13.8738 13.7169 14.0673 13.6202L20.7675 10.27C21.5745 9.86658 21.4767 8.68515 20.6144 8.41984L4.8053 3.55549C4.03802 3.31941 3.31935 4.03808 3.55543 4.80536L8.41978 20.6145C8.68509 21.4767 9.86652 21.5745 10.27 20.7676Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/system/outline/code",
+    "section": "ui",
+    "category": "system",
+    "type": "outline",
+    "name": "code",
+    "component": "CodeIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 7L20 12L15 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M9 17L4 12L9 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/system/outline/cylinder",
+    "section": "ui",
+    "category": "system",
+    "type": "outline",
+    "name": "cylinder",
+    "component": "CylinderIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 17L6 7M18 7L18 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 17C18 18.6569 15.3137 20 12 20C8.68629 20 6 18.6569 6 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 7C18 8.65685 15.3137 10 12 10C8.68629 10 6 8.65685 6 7C6 5.34315 8.68629 4 12 4C15.3137 4 18 5.34315 18 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/system/outline/data",
+    "section": "ui",
+    "category": "system",
+    "type": "outline",
+    "name": "data",
+    "component": "DataIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 17L6 7M18 7L18 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 17C18 18.6569 15.3137 20 12 20C8.68629 20 6 18.6569 6 17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 12C18 13.6569 15.3137 15 12 15C8.68629 15 6 13.6569 6 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 7C18 8.65685 15.3137 10 12 10C8.68629 10 6 8.65685 6 7C6 5.34315 8.68629 4 12 4C15.3137 4 18 5.34315 18 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/system/outline/mouse",
+    "section": "ui",
+    "category": "system",
+    "type": "outline",
+    "name": "mouse",
+    "component": "MouseIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 10V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 9V15C18 18.3137 15.3137 21 12 21C8.68629 21 6 18.3137 6 15V9C6 5.68629 8.68629 3 12 3C15.3137 3 18 5.68629 18 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-01",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-01",
+    "component": "User01Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 21C5 17.134 8.13401 14 12 14C15.866 14 19 17.134 19 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-02",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-02",
+    "component": "User02Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 21C4 18.2386 7.58172 16 12 16C16.4183 16 20 18.2386 20 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 8C17 10.7614 14.7614 13 12 13C9.23858 13 7 10.7614 7 8C7 5.23858 9.23858 3 12 3C14.7614 3 17 5.23858 17 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-03",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-03",
+    "component": "User03Icon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 19C6 16.7909 8.68629 15 12 15C15.3137 15 18 16.7909 18 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 8C16 10.2091 14.2091 12 12 12C9.79086 12 8 10.2091 8 8C8 5.79086 9.79086 4 12 4C14.2091 4 16 5.79086 16 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-add",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-add",
+    "component": "UserAddIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 19C3 16.7909 5.68629 15 9 15C12.3137 15 15 16.7909 15 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 16V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16 13L22 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8C13 10.2091 11.2091 12 9 12C6.79086 12 5 10.2091 5 8C5 5.79086 6.79086 4 9 4C11.2091 4 13 5.79086 13 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-check",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-check",
+    "component": "UserCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 19C3 16.7909 5.68629 15 9 15C12.3137 15 15 16.7909 15 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M21 10L17 14L15 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8C13 10.2091 11.2091 12 9 12C6.79086 12 5 10.2091 5 8C5 5.79086 6.79086 4 9 4C11.2091 4 13 5.79086 13 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-circle",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-circle",
+    "component": "UserCircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17.2165 19.3323C15.9348 17.9008 14.0725 17 11.9998 17C9.92718 17 8.06492 17.9008 6.7832 19.3323\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 11C15 12.6569 13.6569 14 12 14C10.3431 14 9 12.6569 9 11C9 9.34315 10.3431 8 12 8C13.6569 8 15 9.34315 15 11Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-close",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-close",
+    "component": "UserCloseIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 19C3 16.7909 5.68629 15 9 15C12.3137 15 15 16.7909 15 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 14L21 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M17 10L21 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8C13 10.2091 11.2091 12 9 12C6.79086 12 5 10.2091 5 8C5 5.79086 6.79086 4 9 4C11.2091 4 13 5.79086 13 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-remove",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-remove",
+    "component": "UserRemoveIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 19C3 16.7909 5.68629 15 9 15C12.3137 15 15 16.7909 15 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 13H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8C13 10.2091 11.2091 12 9 12C6.79086 12 5 10.2091 5 8C5 5.79086 6.79086 4 9 4C11.2091 4 13 5.79086 13 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/user-voice",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "user-voice",
+    "component": "UserVoiceIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 19C3 16.7909 5.68629 15 9 15C12.3137 15 15 16.7909 15 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M16.8281 5.17163C17.1996 5.54307 17.4942 5.98402 17.6952 6.46932C17.8962 6.95463 17.9997 7.47477 17.9997 8.00006C17.9997 8.52535 17.8962 9.04549 17.6952 9.53079C17.4942 10.0161 17.1996 10.4571 16.8281 10.8285\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 8C13 10.2091 11.2091 12 9 12C6.79086 12 5 10.2091 5 8C5 5.79086 6.79086 4 9 4C11.2091 4 13 5.79086 13 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M19 3C19.6566 3.65661 20.1775 4.43612 20.5328 5.29402C20.8882 6.15192 21.0711 7.07141 21.0711 8C21.0711 8.92858 20.8882 9.84808 20.5328 10.706C20.1775 11.5639 19.6566 12.3434 19 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/users",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "users",
+    "component": "UsersIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 16.2276C19.3304 16.7767 21 18.2584 21 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M3 20C3 17.7909 5.68629 16 9 16C12.3137 16 15 17.7909 15 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 13C17.2091 13 19 11.2091 19 9C19 6.79086 17.2091 5 15 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M13 9C13 11.2091 11.2091 13 9 13C6.79086 13 5 11.2091 5 9C5 6.79086 6.79086 5 9 5C11.2091 5 13 6.79086 13 9Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/user/outline/users-group",
+    "section": "ui",
+    "category": "user",
+    "type": "outline",
+    "name": "users-group",
+    "component": "UsersGroupIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 20C7 18.3431 9.23858 17 12 17C14.7614 17 17 18.3431 17 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 14.2495C19.7659 14.7124 21 15.7697 21 16.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 14.2495C4.2341 14.7124 3 15.7697 3 16.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 11C15 12.6569 13.6569 14 12 14C10.3431 14 9 12.6569 9 11C9 9.34315 10.3431 8 12 8C13.6569 8 15 9.34315 15 11Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M18 10.2361C18.6137 9.68679 19 8.8885 19 8C19 6.34315 17.6569 5 16 5C15.2316 5 14.5308 5.28885 14 5.76389\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M6 10.2361C5.38625 9.68679 5 8.8885 5 8C5 6.34315 6.34315 5 8 5C8.76835 5 9.46924 5.28885 10 5.76389\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/circle",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "circle",
+    "component": "CircleIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/circle-check",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "circle-check",
+    "component": "CircleCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 10L11 14L9 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/circle-warning",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "circle-warning",
+    "component": "CircleWarningIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.9502 15.45H12.0502V15.55H11.9502V15.45Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 8.44995V12.45\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/info",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "info",
+    "component": "InfoIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 11V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.9502 8H12.0502V8.1H11.9502V8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/octagon-check",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "octagon-check",
+    "component": "OctagonCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.317 3H8.68296C8.41775 3 8.16339 3.10536 7.97586 3.29289L3.29289 7.97586C3.10536 8.16339 3 8.41775 3 8.68296V15.317C3 15.5822 3.10536 15.8366 3.29289 16.0241L7.97585 20.7071C8.16339 20.8946 8.41774 21 8.68296 21H15.317C15.5823 21 15.8366 20.8946 16.0241 20.7071L20.7071 16.0241C20.8946 15.8366 21 15.5823 21 15.317V8.68296C21 8.41774 20.8946 8.16339 20.7071 7.97585L16.0241 3.29289C15.8366 3.10536 15.5823 3 15.317 3Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 10L11 14L9 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/octagon-warning",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "octagon-warning",
+    "component": "OctagonWarningIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.317 3H8.68296C8.41775 3 8.16339 3.10536 7.97586 3.29289L3.29289 7.97586C3.10536 8.16339 3 8.41775 3 8.68296V15.317C3 15.5822 3.10536 15.8366 3.29289 16.0241L7.97585 20.7071C8.16339 20.8946 8.41774 21 8.68296 21H15.317C15.5823 21 15.8366 20.8946 16.0241 20.7071L20.7071 16.0241C20.8946 15.8366 21 15.5823 21 15.317V8.68296C21 8.41774 20.8946 8.16339 20.7071 7.97585L16.0241 3.29289C15.8366 3.10536 15.5823 3 15.317 3Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.9502 15.45H12.0502V15.55H11.9502V15.45Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 8.44995V12.45\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/stop-sign",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "stop-sign",
+    "component": "StopSignIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M5.75 5.75L18.25 18.25\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/wavy",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "wavy",
+    "component": "WavyIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8.4404 4.952L6.8413 5.07961C5.90117 5.15463 5.15463 5.90117 5.07961 6.8413L4.952 8.4404C4.91985 8.84327 4.76143 9.22573 4.49929 9.53333L3.45879 10.7543C2.84707 11.4721 2.84707 12.5279 3.45879 13.2457L4.49929 14.4667C4.76143 14.7743 4.91985 15.1567 4.952 15.5596L5.07961 17.1587C5.15463 18.0988 5.90117 18.8454 6.8413 18.9204L8.4404 19.048C8.84327 19.0802 9.22573 19.2386 9.53333 19.5007L10.7543 20.5412C11.4721 21.1529 12.5279 21.1529 13.2457 20.5412L14.4667 19.5007C14.7743 19.2386 15.1567 19.0802 15.5596 19.048L17.1587 18.9204C18.0988 18.8454 18.8454 18.0988 18.9204 17.1587L19.048 15.5596C19.0802 15.1567 19.2386 14.7743 19.5007 14.4667L20.5412 13.2457C21.1529 12.5279 21.1529 11.4721 20.5412 10.7543L19.5007 9.53333C19.2386 9.22573 19.0802 8.84327 19.048 8.4404L18.9204 6.8413C18.8454 5.90117 18.0988 5.15463 17.1587 5.07961L15.5596 4.952C15.1567 4.91985 14.7743 4.76143 14.4667 4.49929L13.2457 3.45879C12.5279 2.84707 11.4721 2.84707 10.7543 3.45879L9.53333 4.49929C9.22573 4.76143 8.84327 4.91985 8.4404 4.952Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/wavy-check",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "wavy-check",
+    "component": "WavyCheckIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8.4404 4.952L6.8413 5.07961C5.90117 5.15463 5.15463 5.90117 5.07961 6.8413L4.952 8.4404C4.91985 8.84327 4.76143 9.22573 4.49929 9.53333L3.45879 10.7543C2.84707 11.4721 2.84707 12.5279 3.45879 13.2457L4.49929 14.4667C4.76143 14.7743 4.91985 15.1567 4.952 15.5596L5.07961 17.1587C5.15463 18.0988 5.90117 18.8454 6.8413 18.9204L8.4404 19.048C8.84327 19.0802 9.22573 19.2386 9.53333 19.5007L10.7543 20.5412C11.4721 21.1529 12.5279 21.1529 13.2457 20.5412L14.4667 19.5007C14.7743 19.2386 15.1567 19.0802 15.5596 19.048L17.1587 18.9204C18.0988 18.8454 18.8454 18.0988 18.9204 17.1587L19.048 15.5596C19.0802 15.1567 19.2386 14.7743 19.5007 14.4667L20.5412 13.2457C21.1529 12.5279 21.1529 11.4721 20.5412 10.7543L19.5007 9.53333C19.2386 9.22573 19.0802 8.84327 19.048 8.4404L18.9204 6.8413C18.8454 5.90117 18.0988 5.15463 17.1587 5.07961L15.5596 4.952C15.1567 4.91985 14.7743 4.76143 14.4667 4.49929L13.2457 3.45879C12.5279 2.84707 11.4721 2.84707 10.7543 3.45879L9.53333 4.49929C9.22573 4.76143 8.84327 4.91985 8.4404 4.952Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M15 10L11 14L9 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui/warning/outline/wavy-warning",
+    "section": "ui",
+    "category": "warning",
+    "type": "outline",
+    "name": "wavy-warning",
+    "component": "WavyWarningIcon",
+    "lightSvg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8.4404 4.952L6.8413 5.07961C5.90117 5.15463 5.15463 5.90117 5.07961 6.8413L4.952 8.4404C4.91985 8.84327 4.76143 9.22573 4.49929 9.53333L3.45879 10.7543C2.84707 11.4721 2.84707 12.5279 3.45879 13.2457L4.49929 14.4667C4.76143 14.7743 4.91985 15.1567 4.952 15.5596L5.07961 17.1587C5.15463 18.0988 5.90117 18.8454 6.8413 18.9204L8.4404 19.048C8.84327 19.0802 9.22573 19.2386 9.53333 19.5007L10.7543 20.5412C11.4721 21.1529 12.5279 21.1529 13.2457 20.5412L14.4667 19.5007C14.7743 19.2386 15.1567 19.0802 15.5596 19.048L17.1587 18.9204C18.0988 18.8454 18.8454 18.0988 18.9204 17.1587L19.048 15.5596C19.0802 15.1567 19.2386 14.7743 19.5007 14.4667L20.5412 13.2457C21.1529 12.5279 21.1529 11.4721 20.5412 10.7543L19.5007 9.53333C19.2386 9.22573 19.0802 8.84327 19.048 8.4404L18.9204 6.8413C18.8454 5.90117 18.0988 5.15463 17.1587 5.07961L15.5596 4.952C15.1567 4.91985 14.7743 4.76143 14.4667 4.49929L13.2457 3.45879C12.5279 2.84707 11.4721 2.84707 10.7543 3.45879L9.53333 4.49929C9.22573 4.76143 8.84327 4.91985 8.4404 4.952Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M11.9502 15.45H12.0502V15.55H11.9502V15.45Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/><path d=\"M12 8.44995V12.45\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentColor\"/></svg>"
+  }
+]

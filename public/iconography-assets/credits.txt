@@ -1,0 +1,8 @@
+Iconography artwork credits
+
+The downloadable and browsable glyphs adapt coolicons v4.1 by Kryston Schwarze.
+Source: https://github.com/krystonschwarze/coolicons/releases/tag/v4.1
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Changes include icon naming, categorization, SVG normalization, and theme colors.

@@ -1,6 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, Calendar, Building2, Sun, Moon } from 'lucide-react';
 import { EXPERIENCE, THEMES, THEME_RGB_VALUES } from '@/lib/constants';
 import { motion } from 'framer-motion';
@@ -646,6 +647,11 @@ export default function ExperienceView({ slug }: { slug: string }) {
                                 </a>
                             ))}
                         </div>
+                    )}
+                    {slug === 'sonic-labs' && (
+                        <Link href="/iconography" prefetch={false} className="inline-flex mt-5 text-[var(--text-main)] underline underline-offset-4">
+                            Iconography case study
+                        </Link>
                     )}
                 </motion.div>
 

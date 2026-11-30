@@ -51,11 +51,13 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-    "Product Design", "User Research", "Design Systems", "Wireframing", "Prototyping",
+    "Product Design", "Frontend Development", "Design Systems", "Prototyping",
     "Blockchain", "Decentralized Applications"
 ];
 
 export const TOOLS = [
+    "TypeScript",
+    "Python",
     "Adobe Suite",
     "Figma",
     "Next.js",

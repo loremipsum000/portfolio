@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { 
     ArrowUpRight, 
     Layers, 
+    LayoutGrid,
     Zap, 
     Mail, 
     Globe, 
@@ -16,22 +17,35 @@ import Image from 'next/image';
 import MouseSpotlight from '@/components/MouseSpotlight';
 import SystemStatus from '@/components/SystemStatus';
 import ThemeSelector from '@/components/ThemeSelector';
-import Visualizer from '@/components/Visualizer';
 import PersonalInterests from '@/components/PersonalInterests';
 import BookFavorites from '@/components/BookFavorites';
 import FavoriteMemes from '@/components/FavoriteMemes';
 import CopyEmailButton from '@/components/CopyEmailButton';
 import { EXPERIENCE, SKILLS, TOOLS, LANGUAGES, THEME_RGB_VALUES } from '@/lib/constants';
 import Link from 'next/link';
+import previewStyles from '@/components/IconographyPreview.module.css';
+
+const iconographyPreview = [
+    'layers', 'arrow-up-right-md', 'bell',
+    'map-pin', 'play-circle', 'chat-conversation',
+    'clock', 'star', 'search-magnifying-glass',
+];
+
+const sideProjects = [
+    { title: 'Clove', href: 'https://clovetrade.framer.website/', image: '/media/clove-icon.jpg', tileClassName: 'bg-[#1a1a1a]', imageClassName: 'size-[52%]' },
+    { title: 'Color Synth 3000', href: 'https://www.thecolorsynth.xyz/', image: '/media/side-projects/color-synth.webp' },
+    { title: 'Argus', href: 'https://argus.world/', image: '/media/side-projects/argus.jpg' },
+    { title: 'Madang', href: 'https://madang.fun/', image: '/media/side-projects/madang-profile.webp' },
+];
 
 export default function Home() {
     const [activeTheme, setActiveTheme] = useState(0);
     const [isDark, setIsDark] = useState(true);
 
-    useEffect(() => {
-        // Save theme preference
-        localStorage.setItem('activeTheme', activeTheme.toString());
-    }, [activeTheme]);
+    function changeTheme(themeIndex: number) {
+        setActiveTheme(themeIndex);
+        localStorage.setItem('activeTheme', String(themeIndex));
+    }
 
     useEffect(() => {
         // Save dark mode preference
@@ -93,14 +107,14 @@ export default function Home() {
             }}></div>
 
             <main className="max-w-[1280px] mx-auto relative z-10 px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8 lg:pt-12">
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-8 gap-3 sm:gap-4 auto-rows-min">
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-12 gap-3 sm:gap-4 auto-rows-min">
                     
                     {/* 1. HERO (4x2) */}
                     <motion.section 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-3 lg:col-span-2 xl:col-span-4 lg:row-span-2 rounded-2xl sm:rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 min-h-[300px] sm:min-h-[400px]"
+                        className="col-span-1 sm:col-span-2 md:col-span-3 lg:col-span-6 lg:row-span-2 rounded-2xl sm:rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 min-h-[300px] sm:min-h-[400px]"
                     >
                         <div className="relative z-10">
                             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-[var(--text-main)] mb-4">
@@ -125,7 +139,7 @@ export default function Home() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.1 }}
-                        className="col-span-1 sm:col-span-1 md:col-span-1 lg:col-span-1 xl:col-span-2 lg:row-span-2 min-h-[200px] sm:min-h-[300px]"
+                        className="col-span-1 lg:col-span-3 lg:row-span-2 min-h-[200px] sm:min-h-[300px]"
                     >
                         <SystemStatus isDark={isDark} />
                     </motion.div>
@@ -135,11 +149,11 @@ export default function Home() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.2 }}
-                        className="hidden sm:flex md:hidden lg:flex col-span-1 sm:col-span-1 xl:col-span-2 lg:row-span-2 flex-col gap-3 h-full"
+                        className="hidden sm:flex md:hidden lg:flex col-span-1 lg:col-span-3 lg:row-span-2 flex-col gap-3 h-full"
                     >
                         {/* 3. THEME */}
                         <div className="flex-1 min-h-[150px] sm:min-h-[180px]">
-                            <ThemeSelector currentTheme={activeTheme} setTheme={setActiveTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
+                            <ThemeSelector currentTheme={activeTheme} setTheme={changeTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
                         </div>
                         {/* 4. BEHANCE */}
                         <a 
@@ -167,7 +181,7 @@ export default function Home() {
                         transition={{ duration: 0.5, delay: 0.2 }}
                         className="col-span-1 sm:hidden md:col-span-1 md:flex lg:hidden min-h-[150px] sm:min-h-[180px]"
                     >
-                        <ThemeSelector currentTheme={activeTheme} setTheme={setActiveTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
+                        <ThemeSelector currentTheme={activeTheme} setTheme={changeTheme} isDark={isDark} toggleDarkMode={() => setIsDark(!isDark)} />
                     </motion.div>
 
                     {/* 4. BEHANCE - Separate on md only, hidden on sm and lg (shown in wrapper above) */}
@@ -191,12 +205,12 @@ export default function Home() {
                         <div className="absolute inset-0 opacity-10 mix-blend-overlay" style={{ backgroundImage: "url('https://www.transparenttextures.com/patterns/carbon-fibre.png')" }}></div>
                     </motion.a>
 
-                    {/* 5. EXPERIENCE (2 columns on lg) */}
+                    {/* Experience */}
                     <motion.div 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.4 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-2 lg:col-span-2 xl:col-span-4 lg:row-span-2 rounded-2xl sm:rounded-3xl p-6 sm:p-8 bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 flex flex-col h-[400px] sm:h-[450px] lg:h-auto"
+                        className="col-span-full lg:col-span-6 rounded-2xl sm:rounded-3xl p-6 sm:p-8 bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 flex flex-col h-[400px] sm:h-[450px] lg:h-[400px]"
                     >
                         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6 flex-shrink-0">
                             <h2 className="text-lg sm:text-xl font-medium text-[var(--text-main)] flex items-center gap-2">
@@ -215,8 +229,15 @@ export default function Home() {
                                         className="group/item flex flex-col sm:flex-row sm:items-baseline md:flex-row md:items-baseline justify-between gap-1 sm:gap-2 md:gap-4 py-3 transition-colors cursor-pointer"
                                     >
                                         <div className="flex-1">
-                                            <div className="flex items-center gap-2">
-                                                <span className="font-medium text-[var(--text-main)] group-hover/item:text-[rgb(var(--theme-rgb))] transition-colors">{job.role}</span>
+                                            <div className="flex items-baseline gap-2">
+                                                <span className="font-medium text-[var(--text-main)] group-hover/item:text-[rgb(var(--theme-rgb))] transition-colors">
+                                                    {job.slug === 'porsche-digital' ? (
+                                                        <>
+                                                            <span className="lg:max-xl:sr-only">{job.role}</span>
+                                                            <span aria-hidden="true" className="hidden whitespace-nowrap lg:max-xl:inline">Design System Eng.</span>
+                                                        </>
+                                                    ) : job.role}
+                                                </span>
                                                 <span className="text-[var(--text-muted)] text-sm hidden md:inline">at</span>
                                                 <span className="text-[var(--text-muted)] text-sm hidden md:inline group-hover/item:text-[var(--text-main)] transition-colors">{job.company}</span>
                                             </div>
@@ -235,85 +256,73 @@ export default function Home() {
                         </div>
                     </motion.div>
 
-                    {/* 5.5. LATEST SIDE PROJECTS (1/2 width on sm, 1 column on md) */}
-                    <motion.div
+                    <Link
+                        href="/iconography"
+                        prefetch={false}
+                        className="col-span-full md:col-span-1 lg:col-span-4 lg:col-start-5 lg:row-start-4 min-h-[248px] rounded-2xl sm:rounded-3xl group flex flex-col gap-4 p-5 sm:p-6 bg-[var(--panel-bg)] border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[rgb(var(--theme-rgb))]"
+                    >
+                        <div
+                            aria-hidden="true"
+                            className={`${previewStyles.preview} grid flex-1 min-h-[144px] grid-cols-3 grid-rows-3 gap-px overflow-hidden rounded-xl border border-[var(--border-color)] bg-[var(--border-color)]`}
+                        >
+                            {iconographyPreview.map(glyph => (
+                                <span
+                                    key={glyph}
+                                    data-featured={glyph === 'play-circle'}
+                                    className={`${previewStyles.tile} grid place-items-center`}
+                                >
+                                    <svg className="size-6 lg:size-7" viewBox="0 0 24 24">
+                                        <use href={`/iconography-assets/home-preview.svg#${glyph}`} />
+                                    </svg>
+                                </span>
+                            ))}
+                        </div>
+                        <div>
+                            <h3 className="text-lg sm:text-xl lg:text-2xl font-semibold text-[var(--text-main)] group-hover:text-[rgb(var(--theme-rgb))] transition-colors">Iconography</h3>
+                            <p className="mt-1 text-sm text-[var(--text-muted)]">Open-source icons for Figma and React.</p>
+                        </div>
+                    </Link>
+
+                    <motion.section
+                        aria-labelledby="side-projects-title"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.45 }}
-                        className="col-span-1 sm:col-span-1 md:col-span-1 lg:col-span-1 xl:col-span-2 lg:row-span-1 flex min-h-[340px] flex-col gap-3 rounded-2xl border border-[var(--border-color)] bg-[var(--panel-bg)] p-3 backdrop-blur-md transition-all duration-500 hover:border-[rgb(var(--theme-rgb))]/50 sm:min-h-[380px] sm:rounded-3xl lg:min-h-[300px] xl:min-h-[320px]"
+                        className="col-span-full md:col-span-2 lg:col-span-4 lg:col-start-1 lg:row-start-4 flex flex-col gap-4 rounded-2xl border border-[var(--border-color)] bg-[var(--panel-bg)] p-5 backdrop-blur-md sm:rounded-3xl sm:p-6 lg:p-5"
                     >
-                        {[
-                            {
-                                href: 'https://clovetrade.framer.website/',
-                                src: '/media/clove-icon.jpg',
-                                alt: 'Clove trading app icon',
-                                label: 'LATEST SIDE PROJECT',
-                                title: 'Clove',
-                                description: 'Trading product concept and visual identity.',
-                                cardClassName: 'bg-[#1A1A1A]',
-                                imageClassName: 'object-contain'
-                            },
-                            {
-                                href: 'https://www.thecolorsynth.xyz/',
-                                src: '/media/Color-synth-3000-cover.jpg',
-                                alt: 'Color Synth 3000 - Color Palette Synthesizer',
-                                label: 'SIDE PROJECT',
-                                title: 'Color Synth 3000',
-                                description: 'Skeuomorphic color palette synthesiser.',
-                                cardClassName: 'bg-[var(--panel-bg)]',
-                                imageClassName: 'object-cover group-hover/project:scale-105'
-                            }
-                        ].map((project) => (
-                            <a
-                                key={project.title}
-                                href={project.href}
-                                target="_blank"
-                                rel="noreferrer"
-                                aria-label={`Open ${project.title}`}
-                                className={`group/project relative flex-1 overflow-hidden rounded-xl border border-[var(--border-color)] ${project.cardClassName} transition-all duration-500 hover:border-[rgb(var(--theme-rgb))]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--theme-rgb))] sm:rounded-2xl`}
-                            >
-                                <Image
-                                    src={project.src}
-                                    alt={project.alt}
-                                    fill
-                                    className={`${project.imageClassName} transition-transform duration-500`}
-                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                                />
-                                <div className="absolute inset-0 bg-black/0 backdrop-blur-0 transition-all duration-300 group-hover/project:bg-black/55 group-hover/project:backdrop-blur-sm group-focus-visible/project:bg-black/55 group-focus-visible/project:backdrop-blur-sm" />
-                                <div className="absolute inset-0 flex min-w-0 flex-col justify-end p-3 opacity-0 transition-opacity duration-300 group-hover/project:opacity-100 group-focus-visible/project:opacity-100 sm:p-4">
-                                    <div className="mb-1.5 flex min-w-0 items-center gap-2">
-                                        <span className="min-w-0 font-mono text-[9px] uppercase tracking-wider text-white/70 sm:text-[10px]">
-                                            {project.label}
-                                        </span>
-                                        <ArrowUpRight size={13} className="shrink-0 text-white/70 transition-transform group-hover/project:-translate-y-0.5 group-hover/project:translate-x-0.5" />
-                                    </div>
-                                    <h3 className="text-base font-semibold leading-tight text-white sm:text-lg">
-                                        {project.title}
-                                    </h3>
-                                    <p className="mt-1 text-[11px] leading-snug text-white/75 sm:text-xs">
-                                        {project.description}
-                                    </p>
-                                </div>
-                            </a>
-                        ))}
-                    </motion.div>
-
-                    {/* 6. VISUALIZER (1/2 width on sm, 1 column on md) */}
-                    <motion.div 
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.5 }}
-                        className="col-span-1 sm:col-span-1 md:col-span-1 lg:col-span-1 xl:col-span-2 lg:row-span-1 min-h-[200px] sm:min-h-[250px] lg:min-h-[280px] xl:min-h-[300px]"
-                    >
-                        <Visualizer isDark={isDark} />
-                    </motion.div>
+                        <h2 id="side-projects-title" className="flex items-center gap-2 text-sm font-medium text-[var(--text-muted)]">
+                            <LayoutGrid size={16} aria-hidden="true" className="text-[rgb(var(--theme-rgb))]" />
+                            Side Projects
+                        </h2>
+                        <div className="grid grid-cols-2 gap-3">
+                            {sideProjects.map(project => (
+                                <a
+                                    key={project.title}
+                                    href={project.href}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label={project.title}
+                                    className={`grid aspect-square min-w-0 place-items-center overflow-hidden rounded-[21%] motion-safe:transition-transform motion-safe:duration-200 motion-safe:hover:scale-[1.02] motion-safe:active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(var(--theme-rgb))] ${project.tileClassName ?? ''}`}
+                                >
+                                    <Image
+                                        src={project.image}
+                                        alt=""
+                                        width={400}
+                                        height={400}
+                                        unoptimized
+                                        className={`block object-contain ${project.imageClassName ?? 'size-full'}`}
+                                    />
+                                </a>
+                            ))}
+                        </div>
+                    </motion.section>
 
                     {/* 7. SKILLS / CONNECT (1/2 width on sm, 2 columns on md) */}
                     <motion.div 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.55 }}
-                        className="col-span-1 sm:col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-4 lg:row-span-1 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 min-h-[200px] sm:min-h-[400px] lg:min-h-[280px] xl:min-h-[300px]"
+                        className="col-span-1 md:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col bg-[var(--panel-bg)] backdrop-blur-md border border-[var(--border-color)] hover:border-[rgb(var(--theme-rgb))]/50 hover:bg-[rgb(var(--theme-rgb))]/5 transition-all duration-500 min-h-[200px] sm:min-h-[400px] lg:min-h-[280px] xl:min-h-[300px]"
                     >
                         <div className="flex flex-col sm:flex-col sm:justify-between sm:h-full lg:flex-row lg:items-start lg:justify-between gap-4 sm:gap-4 lg:gap-6">
                             <div className="flex-1 lg:flex-[3]">
@@ -377,22 +386,22 @@ export default function Home() {
                         </div>
                     </motion.div>
 
-                    {/* 8. PERSONAL INTERESTS (1/2 width on sm, 1 column on md) */}
+                    {/* Personal Interests */}
                     <motion.div 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.6 }}
-                        className="col-span-1 sm:col-span-1 md:col-span-1 lg:col-span-1 xl:col-span-2 lg:row-span-1 xl:row-span-1 min-h-[250px] sm:min-h-[300px] md:min-h-[220px]"
+                        className="col-span-1 lg:col-span-4 lg:col-start-9 lg:row-start-4 min-h-[250px] sm:min-h-[300px] md:min-h-[220px]"
                     >
                         <PersonalInterests />
                     </motion.div>
 
-                    {/* 9. BOOK FAVORITES (Full width on sm, 2 columns on md) */}
+                    {/* Book Favorites */}
                     <motion.div 
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.7 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-2 lg:col-span-3 xl:col-span-6 lg:row-span-1 min-h-[250px] sm:min-h-[220px] md:min-h-[220px]"
+                        className="col-span-full min-w-0 min-h-[250px] sm:min-h-[220px]"
                     >
                         <BookFavorites />
                     </motion.div>
@@ -402,13 +411,13 @@ export default function Home() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.75 }}
-                        className="col-span-1 sm:col-span-2 md:col-span-4 lg:col-span-4 xl:col-span-8 lg:row-span-1 min-h-[250px] sm:min-h-[220px] md:min-h-[220px]"
+                        className="col-span-full min-h-[250px] sm:min-h-[220px]"
                     >
                         <FavoriteMemes />
                     </motion.div>
 
                     {/* 11. FOOTER (Full Width) */}
-                    <footer className="col-span-1 sm:col-span-2 md:col-span-3 lg:col-span-4 xl:col-span-8 mt-6 sm:mt-8 border-t border-[var(--border-color)] pt-6 sm:pt-8 pb-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-[var(--text-muted)] text-xs sm:text-sm">
+                    <footer className="col-span-full mt-6 sm:mt-8 border-t border-[var(--border-color)] pt-6 sm:pt-8 pb-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-[var(--text-muted)] text-xs sm:text-sm">
                         <div className="flex items-center gap-2 mb-4 md:mb-0">
                             <span className="w-2 h-2 bg-zinc-500 rounded-full"></span>
                             <span className="font-mono text-xs">Based in Croatia / Open to Contracts</span>

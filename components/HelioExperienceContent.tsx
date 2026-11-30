@@ -28,6 +28,7 @@ interface HelioExperienceContentProps {
 }
 
 const moonPayArticle = 'https://www.moonpay.com/newsroom/helio-acquisition';
+const helioSeedAnnouncement = 'https://www.globenewswire.com/news-release/2023/04/13/2646504/0/en/Helio-Raises-3-3-Million-to-Power-Web3-Payments-for-Merchants.html';
 const reportedAmountSource = 'https://www.coindesk.com/business/2025/01/13/moon-pay-buys-crypto-payment-processor-helio-for-175-m';
 
 const helioImages: ModalImage[] = [
@@ -70,9 +71,9 @@ const helioImages: ModalImage[] = [
 ];
 
 const stats = [
-    { label: '6,000+ merchants', detail: 'Merchant and creator adoption' },
-    { label: '$1.5B+ processed', detail: 'Transaction volume handled by Helio' },
-    { label: 'Millions of users', detail: 'Consumer reach across checkout flows' }
+    { label: '6,000+ merchants', detail: 'On the platform at acquisition · January 2025', source: moonPayArticle },
+    { label: '$1.5B+ processed', detail: 'Cumulative transaction volume · January 2025', source: moonPayArticle },
+    { label: '$10M+ in early payments', detail: '900+ merchants and 35,000 users by April 2023', source: helioSeedAnnouncement }
 ];
 
 const contributionItems: Array<{ label: string; detail: string; icon: LucideIcon }> = [
@@ -269,10 +270,19 @@ const IntroPanel = () => (
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1">
                 {stats.map((item) => (
-                    <div key={item.label} className="border-b border-[var(--border-color)] p-5 last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0 lg:border-b lg:border-r-0 lg:last:border-b-0">
-                        <div className="font-mono text-xl sm:text-2xl text-[var(--text-main)]">{item.label}</div>
+                    <a
+                        key={item.label}
+                        href={item.source}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="group block border-b border-[var(--border-color)] p-5 transition-colors hover:bg-[rgb(var(--theme-rgb))]/5 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[rgb(var(--theme-rgb))] last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0 lg:border-b lg:border-r-0 lg:last:border-b-0"
+                    >
+                        <div className="flex items-baseline justify-between gap-2">
+                            <span className="font-mono text-xl sm:text-2xl text-[var(--text-main)]">{item.label}</span>
+                            <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5 shrink-0 self-start text-[var(--text-muted)] transition-colors group-hover:text-[rgb(var(--theme-rgb))]" />
+                        </div>
                         <div className="mt-2 text-xs leading-relaxed text-[var(--text-muted)]">{item.detail}</div>
-                    </div>
+                    </a>
                 ))}
             </div>
         </div>
